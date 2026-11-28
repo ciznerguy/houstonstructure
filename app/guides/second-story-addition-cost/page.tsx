@@ -59,6 +59,22 @@ const faqs = [
     a: "Yes. Both mean building a new floor on top of an existing house, either over the whole footprint or over one part of it, such as a wing or the garage. The cost ranges on this page apply to both, and so does the first step: checking whether the house below can carry the new floor.",
   },
   {
+    q: "Who builds second-story additions in Houston?",
+    a: "Usually one of two setups. Either a general contractor builds from drawings an architect and a separate engineer produced, or one firm handles the engineering and the construction together. We are the second kind: the same team checks what your house can carry, draws the structure, pulls the permit and builds the new floor. Whoever you hire, the structural check of the house below should come before anyone prices the job.",
+  },
+  {
+    q: "How long does a second story addition take in Houston?",
+    a: "From the first visit to moving upstairs, usually six to nine months. Roughly half of that is the structural check, design and approvals before construction starts. Construction itself commonly runs three to five months. Our guide to the second story addition timeline breaks it down step by step.",
+  },
+  {
+    q: "Can we live in the house while the second story is built?",
+    a: "Most families do, for most of the job. The days to plan around are when the roof is open over part of the house and when the stair is cut through to the new floor, and those are a few days rather than weeks. If the house below needs heavy reinforcement inside, that part can be harder to live through, and we tell you that before work starts.",
+  },
+  {
+    q: "Will my HOA or deed restrictions allow a second story?",
+    a: "Read them before anyone draws. Many Houston subdivisions limit building height or the number of stories, and some require architectural review of any exterior change. The city can issue a permit for an addition your deed restrictions prohibit, and the neighborhood can still enforce them. Master-planned communities in Katy, Sugar Land and Cypress usually have an HOA review on top of the city or county permit.",
+  },
+  {
     q: "Is it worth getting a callback if I'm still just exploring the idea?",
     a: "Yes. Most of the homeowners we talk to at this stage haven't committed to anything yet, they're trying to figure out if a second story is realistic for their specific house before they invest time in floor plans or contractor quotes. That's exactly the point where an engineer's perspective is most useful.",
   },
@@ -75,14 +91,43 @@ export default function SecondStoryAdditionCostGuidePage() {
     })),
   };
 
+  // 2026-11-28: date and publisher made explicit so the page reads as current
+  // and owned. Update dateModified whenever the content changes.
+  const articleJson = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: "Second Story Addition in Houston: What It Costs and What It Takes",
+    description: metadata.description,
+    dateModified: "2026-11-28",
+    image: `${BUSINESS.siteUrl}/images/second-story-addition-cost-4-completed.jpg`,
+    author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
+    publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
+    about: { "@type": "Service", name: "Second story addition", areaServed: { "@type": "City", name: "Houston, TX" } },
+    mainEntityOfPage: `${BUSINESS.siteUrl}/guides/second-story-addition-cost`,
+  };
+
+  const toc = [
+    ["cost", "What a second story addition costs"],
+    ["worth-it", "Is it worth it in Houston?"],
+    ["areas", "Building up in different parts of Houston"],
+    ["hiring", "Hiring for a second story addition"],
+    ["steps", "The steps, first visit to move-in"],
+    ["questions", "Questions we hear often"],
+  ];
+  const link = "text-[#0B1F3A] underline hover:no-underline";
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJson) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJson) }}
+      />
       <PageHero
-        eyebrow="Guide"
+        eyebrow="Guide · Updated November 2026"
         title="Second Story Addition in Houston: What It Costs and What It Takes"
         subtitle="The honest answer is that it depends more on your existing foundation than on the floor plan you have in mind. Here's what actually drives the number, and what has to happen below before anything goes up."
         ctaLabel="Calculate Your Second-Story Addition Cost"
@@ -149,6 +194,19 @@ export default function SecondStoryAdditionCostGuidePage() {
               different numbers for the same addition.
             </p>
 
+            <nav aria-label="On this page" className="mb-8 rounded-sm border border-slate-200 bg-slate-50 p-5">
+              <div className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500">On this page</div>
+              <ul className="mt-3 space-y-1.5 text-sm">
+                {toc.map(([id, label]) => (
+                  <li key={id}>
+                    <a href={`#${id}`} className={link}>
+                      {label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
               Why building up costs more than building out
             </h2>
@@ -194,7 +252,7 @@ export default function SecondStoryAdditionCostGuidePage() {
               sits underneath it.
             </p>
 
-            <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
+            <h2 id="cost" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
               What a second-story addition typically costs
             </h2>
             <p className="mb-5">
@@ -232,6 +290,34 @@ export default function SecondStoryAdditionCostGuidePage() {
               label="Calculate Your Second-Story Addition Cost"
               className="mb-8 flex w-full py-4"
             />
+
+            <h2 id="worth-it" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
+              Is a second story addition worth it in Houston?
+            </h2>
+            <p className="mb-5">
+              The comparison most families are really making is between building up and moving to a bigger
+              house. Moving has costs that never show up as square footage: selling usually takes 6 to 10
+              percent of the sale price once the agent commissions and closing costs are paid, the purchase
+              has its own closing costs, and the new mortgage is written at today&rsquo;s rate rather than the
+              one you already have. Building up keeps the lot, the street, the school zone and the loan you
+              have, and puts all of the money into the house itself.
+            </p>
+            <p className="mb-5">It tends to be worth it when:</p>
+            <ul className="mb-5 list-disc space-y-2 pl-5">
+              <li>You like where you live and the lot has no room to build out, which is common in the Heights, Bellaire, West U and the master-planned parts of Katy and Sugar Land.</li>
+              <li>The structural check shows the house can carry a second floor as built or with modest reinforcement.</li>
+              <li>The finished house will still fit the street, so the added square footage shows up in what the house is worth.</li>
+            </ul>
+            <p className="mb-5">It tends not to be worth it when:</p>
+            <ul className="mb-5 list-disc space-y-2 pl-5">
+              <li>The foundation needs major work before it can carry anything more, and that work eats a large share of the budget.</li>
+              <li>Deed restrictions or the HOA limit the house to one story.</li>
+              <li>The lot has room to build out, which usually costs less per square foot than going up.</li>
+            </ul>
+            <p className="mb-5">
+              The structural check is what settles the first two, which is why it comes before plans and before
+              a quote.
+            </p>
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
               What actually goes into the number
@@ -295,7 +381,7 @@ export default function SecondStoryAdditionCostGuidePage() {
                 in them (Pearland, Houston Heights, Sugar Land, Katy), at
                 position 10 to 20. This section gives those searches something
                 specific to each place instead of a general answer. */}
-            <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
+            <h2 id="areas" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
               Building up in different parts of the Houston area
             </h2>
             <p className="mb-5">
@@ -315,17 +401,37 @@ export default function SecondStoryAdditionCostGuidePage() {
               after sixty years of clay moving under them, the first job is
               measuring what they carry today.
             </p>
+            <h3 className="mt-6 mb-3 text-lg font-semibold text-[#0B1F3A]">
+              Second story additions in Houston Heights
+            </h3>
             <p className="mb-5">
-              <strong>Houston Heights.</strong> Parts of the Heights are city
-              historic districts. There, an addition that changes how the
-              house looks from the street needs approval from the
-              city&rsquo;s historical commission before the permit, and a
-              second story is usually set back toward the rear so the
-              original front still reads as it did. Many Heights houses sit
-              on pier-and-beam foundations, which changes how the new load
-              reaches the ground: new piers and beams under the floor rather
-              than reinforcement in a slab. More on the area in our page on{" "}
-              <Link href="/locations/houston-heights" className="text-[#0B1F3A] underline hover:no-underline">
+              Parts of the Heights are city historic districts. There, an
+              addition that changes how the house looks from the street needs
+              a Certificate of Appropriateness from the city&rsquo;s
+              historical commission before the permit, and a second story is
+              usually set back toward the rear so the original front still
+              reads as it did. The district design guidelines also look at the
+              height of the addition relative to the original house, so the
+              size of the upstairs is partly decided by what the street will
+              accept, not only by what the structure can carry.
+            </p>
+            <p className="mb-5">
+              Many Heights houses are bungalows on narrow lots, which is
+              exactly why going up comes up so often there: there is no yard
+              left to build out into. Most of them sit on pier-and-beam
+              foundations, which changes how the new load reaches the ground.
+              Instead of reinforcing a slab, the work is usually new piers and
+              beams under the floor, sized for the second story before it goes
+              on. Original framing in these houses is often old-growth lumber
+              that is stronger than modern studs of the same size, but it has
+              also been cut and patched over a century of remodels, so every
+              bearing wall gets checked rather than assumed. Who signs off on
+              what, place by place, is in our guide to{" "}
+              <Link href="/guides/houston-addition-permits" className={link}>
+                home addition permits in Houston
+              </Link>
+              , and more on the area is on our page on{" "}
+              <Link href="/locations/houston-heights" className={link}>
                 structural work in Houston Heights
               </Link>
               .
@@ -360,7 +466,7 @@ export default function SecondStoryAdditionCostGuidePage() {
                 "second story addition houston" (position 12.2), so the
                 hiring question that search carries is answered here too,
                 and other pages link here with that phrase. */}
-            <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
+            <h2 id="hiring" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
               Hiring for a second story addition in Houston
             </h2>
             <p className="mb-5">
@@ -388,6 +494,31 @@ export default function SecondStoryAdditionCostGuidePage() {
               <a href={BUSINESS.phoneHref} className="text-[#0B1F3A] underline hover:no-underline">
                 {BUSINESS.phone}
               </a>
+              .
+            </p>
+
+            <h2 id="steps" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
+              The steps, from the first visit to move-in
+            </h2>
+            <p className="mb-5">
+              A second story addition in Houston usually takes six to nine months from the first visit to moving
+              upstairs. In order:
+            </p>
+            <ol className="mb-5 list-decimal space-y-2 pl-5">
+              <li><strong>The structural check.</strong> One visit, with a written answer in one to two weeks.</li>
+              <li><strong>Design and structural drawings.</strong> Four to eight weeks.</li>
+              <li><strong>Approvals.</strong> City or county permit, HOA review, and a Certificate of Appropriateness in historic districts. Two to eight weeks depending on where you live.</li>
+              <li><strong>Reinforcing what is below.</strong> One to three weeks, only if the check called for it.</li>
+              <li><strong>Roof off, framing and dry-in.</strong> Two to four weeks.</li>
+              <li><strong>Plumbing, wiring and air conditioning.</strong> Three to four weeks, with inspections.</li>
+              <li><strong>Insulation, drywall and the stair.</strong> Two to three weeks.</li>
+              <li><strong>Finishes and final inspection.</strong> Four to six weeks.</li>
+            </ol>
+            <p className="mb-5">
+              Each step, and what you can do to keep it from running long, is in our guide to the{" "}
+              <Link href="/guides/second-story-addition-timeline" className={link}>
+                second story addition timeline
+              </Link>
               .
             </p>
 
@@ -420,7 +551,7 @@ export default function SecondStoryAdditionCostGuidePage() {
               The finished second story, brick-matched to the original house.
             </p>
 
-            <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
+            <h2 id="questions" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
               Questions we hear often
             </h2>
             <div className="space-y-5">
@@ -480,10 +611,10 @@ export default function SecondStoryAdditionCostGuidePage() {
                 Related service
               </div>
               <Link
-                href="/services/home-additions"
+                href="/services/second-story-addition"
                 className="mt-3 block font-semibold text-[#0B1F3A] hover:underline"
               >
-                Home Additions
+                Second Story Addition Contractors
               </Link>
               <a
                 href={BUSINESS.phoneHref}

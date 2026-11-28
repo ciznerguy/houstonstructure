@@ -1427,12 +1427,14 @@ export const SERVICES: Service[] = [
         },
       },
       {
-        heading: "Second stories: the honest conversation about what a single-story house can carry",
+        // 2026-11-28: shortened on Guy's instruction (control-page freeze for
+        // LBW30 waived). The detail now lives on the cost guide, which is the
+        // one page meant to rank for "second story addition houston"; this
+        // page kept competing with it at position 33.
+        heading: "Going up instead of out",
         paragraphs: [
-          "Second-story additions are the projects where the engineering question is most often skipped and where skipping it costs the most.",
-          "A house built as a single story was engineered, or more often just built to habit, to carry one roof and nothing else. The exterior walls, the interior bearing walls, and the footings under them were all sized for that. Put a second floor on top and you've roughly doubled the load on every one of those elements. Sometimes the existing structure has enough margin to take it. Often it doesn't, and the difference isn't something you can see from the driveway.",
-          "We measure. Footing widths and depths, stud spacing and species in the bearing walls, the headers over windows and doors, and the condition of all of it after however many decades it's been standing. Then we calculate what the new floor and roof will weigh and where that weight lands. The answer comes back one of three ways: the house can take it as-is, the house can take it with specific reinforcement, or the house can't reasonably take it and building out is the better path. All three are useful. The third one, delivered before you've paid for drawings, is the most useful of all.",
-          "Going up has enough of its own considerations, the stairs, the roof-off phase, the height limits in your deed restrictions, that we gave it a page of its own: [building a second story](/services/second-story-addition). When reinforcement is needed, it usually means widening footings under the bearing walls, adding posts and beams to shorten spans, or sistering new studs onto the old ones. None of it is exotic. It just has to be sized to the actual gap between what's there and what's needed, and it has to happen before the second floor goes on, not after the cracks appear.",
+          "A house built as a single story was sized to carry one roof. Put a second floor on top and every bearing wall and footing below takes roughly double the load, so the first step is measuring what the house can carry today. The answer is one of three: it can take it as is, it can take it with specific reinforcement, or building out is the better path.",
+          "What that check involves, what a second story costs, and how it plays out in different parts of the city are covered in our guide to a [second story addition in Houston](/guides/second-story-addition-cost). How we design and build one is on our page about [building a second story](/services/second-story-addition).",
         ],
         image: {
           src: "/images/home-additions-2-wall-reinforcement.jpg",
