@@ -190,7 +190,14 @@ export default function HomeAdditionGuidePage() {
               the entire question back on the existing foundation and
               framing. It&rsquo;s also usually the more expensive path per
               square foot, since it often requires reinforcing what&rsquo;s
-              already there before anything new gets built.
+              already there before anything new gets built. Our guide to{" "}
+              <Link
+                href="/guides/second-story-addition-cost"
+                className="text-[#0B1F3A] underline hover:no-underline"
+              >
+                second story addition costs
+              </Link>{" "}
+              has the Houston planning ranges.
             </p>
             <p className="mb-5">
               Neither direction is automatically right. It depends on the

@@ -122,7 +122,16 @@ export default function HowToChooseAStructuralEngineerPage() {
               works on framing in a different climate isn&rsquo;t automatically
               wrong about Houston conditions, but direct experience with local
               soil, drainage patterns, and the area&rsquo;s older housing
-              stock usually means fewer surprises in their evaluation.
+              stock usually means fewer surprises in their evaluation. That
+              experience matters most on a{" "}
+              <Link
+                href="/guides/second-story-addition-cost"
+                className="text-[#0B1F3A] underline hover:no-underline"
+              >
+                second story addition
+              </Link>
+              , where the engineer&rsquo;s check of the slab below should come
+              before anyone prices the job.
             </p>
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
