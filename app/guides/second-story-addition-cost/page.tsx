@@ -91,14 +91,14 @@ export default function SecondStoryAdditionCostGuidePage() {
     })),
   };
 
-  // 2026-11-28: date and publisher made explicit so the page reads as current
+  // 2026-12-06: date and publisher made explicit so the page reads as current
   // and owned. Update dateModified whenever the content changes.
   const articleJson = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Second Story Addition in Houston: What It Costs and What It Takes",
     description: metadata.description,
-    dateModified: "2026-11-28",
+    dateModified: "2026-12-06",
     image: `${BUSINESS.siteUrl}/images/second-story-addition-cost-4-completed.jpg`,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
@@ -127,7 +127,7 @@ export default function SecondStoryAdditionCostGuidePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJson) }}
       />
       <PageHero
-        eyebrow="Guide · Updated November 2026"
+        eyebrow="Guide · Updated December 2026"
         title="Second Story Addition in Houston: What It Costs and What It Takes"
         subtitle="The honest answer is that it depends more on your existing foundation than on the floor plan you have in mind. Here's what actually drives the number, and what has to happen below before anything goes up."
         ctaLabel="Calculate Your Second-Story Addition Cost"
@@ -436,20 +436,41 @@ export default function SecondStoryAdditionCostGuidePage() {
               </Link>
               .
             </p>
+            <h3 className="mt-6 mb-3 text-lg font-semibold text-[#0B1F3A]">
+              Second story additions in Pearland
+            </h3>
             <p className="mb-5">
-              <strong>Pearland.</strong> Pearland has its own building
-              department, and it expects a sealed drawing from a Texas
-              licensed engineer for anything that changes how the house
-              carries load. A second story does. Much of the city was built
-              on former farmland and fill, so what is under the slab deserves
-              a look before the design is settled. See{" "}
+              Pearland has its own building department, and it expects a
+              sealed drawing from a Texas licensed engineer for anything that
+              changes how the house carries load. A second story does. The
+              city also sits across a county line: most of it is in Brazoria
+              County, the north side is in Harris County and a small piece
+              reaches into Fort Bend. That matters less for the building
+              permit than for floodplain and drainage district requirements,
+              which is where a second story here tends to pick up paperwork
+              nobody planned for.
+            </p>
+            <p className="mb-5">
+              The ground is the other half of it. Pearland is low and flat,
+              the water table stays high for most of the year, and much of the
+              city was built on former farmland and fill. A slab that has been
+              moving because water sits against it will keep moving once it
+              carries a second floor, so on a Pearland house we look at
+              grading and drainage before we size anything. Most of the homes
+              we are asked about here are one-story houses from the 1990s and
+              2000s in subdivisions with an HOA, so the architectural review
+              comes on top of the city permit, the same as in Katy and Sugar
+              Land. More on the area is on our page on{" "}
               <Link href="/locations/pearland" className="text-[#0B1F3A] underline hover:no-underline">
                 structural engineering in Pearland
               </Link>
               .
             </p>
+            <h3 className="mt-6 mb-3 text-lg font-semibold text-[#0B1F3A]">
+              Second story additions in Katy and Sugar Land
+            </h3>
             <p className="mb-5">
-              <strong>Katy and Sugar Land.</strong> Lots in the master-planned
+              Lots in the master-planned
               communities are tight and the setbacks leave little room to
               build out, which is why going up comes up so often here. On top
               of the city permit, most of these neighborhoods have an HOA
