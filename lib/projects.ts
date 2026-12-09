@@ -10,6 +10,9 @@ export type Project = {
   // then just does not appear in any location sidebar.
   citySlug?: string; // matches SERVICE_AREAS[].slug
   serviceSlug: string; // matches SERVICES[].slug
+  // Extra service pages that should also list this project. The page itself
+  // still targets serviceSlug; this only adds a card, so it does not compete.
+  alsoServiceSlugs?: string[];
   // Omit both until real (or approved illustrative) images exist for the
   // project. Cards and sidebars render text-only when there is no image.
   image?: string;
@@ -102,10 +105,12 @@ export const PROJECTS: Project[] = [
     // finished work rather than renderings, which is why its page carries no
     // "Illustrative rendering" note under the images.
     slug: "bedroom-bathroom-addition-houston",
-    title: "A Bedroom and Bathroom Added to a Houston Home",
+    title: "A Bedroom and Bathroom Added to a Hunters Creek Village Home",
     summary:
       "An addition that put a new bedroom and a full bathroom onto an existing house. The bathroom is where the work shows: a freestanding tub in an arched alcove, a chevron feature wall, and a geometric mosaic floor that only stays tight if the slab under it does not move.",
+    citySlug: "hunters-creek-village",
     serviceSlug: "home-additions",
+    alsoServiceSlugs: ["bathroom-remodeling"],
     image: "/images/project-bedroom-bath-addition-1-tub-alcove.jpg",
     images: [
       "/images/project-bedroom-bath-addition-1-tub-alcove.jpg",
@@ -113,6 +118,9 @@ export const PROJECTS: Project[] = [
       "/images/project-bedroom-bath-addition-3-arch.jpg",
       "/images/project-bedroom-bath-addition-4-floor-drain.jpg",
       "/images/project-bedroom-bath-addition-5-tub-window.jpg",
+      "/images/project-bedroom-bath-addition-8-tub-alcove-front.jpg",
+      "/images/project-bedroom-bath-addition-7-shower-bench.jpg",
+      "/images/project-bedroom-bath-addition-6-arch-template.jpg",
     ],
   },
   {

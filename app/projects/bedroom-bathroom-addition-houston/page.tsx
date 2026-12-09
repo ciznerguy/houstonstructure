@@ -7,8 +7,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import CostEstimatorCTA from "@/components/CostEstimatorCTA";
 import { BUSINESS } from "@/lib/business";
 
-// Written from photographs of the finished work. Nothing here states a size, a
-// neighbourhood or a date, because none of those were given. What is described
+// Written from photographs of the finished work. The location (Hunters Creek
+// Village) came from Guy on 2026-12-08; nothing here states a size or a date,
+// because neither was given. What is described
 // is what the photographs show and what an addition of this kind requires.
 //
 // These are the first real photographs on the site. Every other project page
@@ -17,16 +18,16 @@ import { BUSINESS } from "@/lib/business";
 // whole value of the page.
 
 export const metadata: Metadata = {
-  title: "Bedroom and Bathroom Addition in Houston, TX",
+  title: "Bedroom and Bathroom Addition in Hunters Creek Village, TX",
   description:
-    "A new bedroom and full bath added to a Houston house. The tile is the visible half. The foundation, drains set before the pour and the framed arch make it last.",
+    "A new bedroom and full bath added to a home in Hunters Creek Village. The tile is the visible half. The foundation, drains set before the pour and the framed arch make it last.",
   openGraph: {
     images: [{ url: "/images/project-bedroom-bath-addition-1-tub-alcove.jpg", width: 1536, height: 2048 }],
   },
 };
 
 type Photo = { src: string; alt: string; caption: string };
-const photos: Record<"tubAlcove" | "shower" | "arch" | "floor" | "tubWindow", Photo> = {
+const photos: Record<"tubAlcove" | "shower" | "arch" | "floor" | "tubWindow" | "archTemplate" | "bench" | "alcoveFront", Photo> = {
   tubAlcove: {
     src: "/images/project-bedroom-bath-addition-1-tub-alcove.jpg",
     alt: "Freestanding white tub standing in an arched alcove lined with chevron-textured tile, marble-look walls either side, an arched window to the right and a geometric mosaic floor running to a wood floor edge",
@@ -52,11 +53,26 @@ const photos: Record<"tubAlcove" | "shower" | "arch" | "floor" | "tubWindow", Ph
     alt: "The freestanding tub in evening light with a brass floor-mounted filler, an arched window behind it and the vanity visible beyond",
     caption: "Evening light through the arched window, with the vanity beyond.",
   },
+  archTemplate: {
+    src: "/images/project-bedroom-bath-addition-6-arch-template.jpg",
+    alt: "Marble-look tiles laid out dry on a floor during construction, cut to the curve of the arch and clipped together, with a metal straightedge along the bottom",
+    caption: "Before anything went on the wall, the tiles around the arch were laid out dry, cut to the curve and clipped together, so every joint was settled on the floor first.",
+  },
+  bench: {
+    src: "/images/project-bedroom-bath-addition-7-shower-bench.jpg",
+    alt: "Built-in shower bench clad in chevron-textured tile with a metal edge trim, set on an octagon mosaic floor beside the linear drain",
+    caption: "The shower bench, clad in the same chevron tile as the alcove behind the tub, with a metal trim on every edge.",
+  },
+  alcoveFront: {
+    src: "/images/project-bedroom-bath-addition-8-tub-alcove-front.jpg",
+    alt: "Freestanding tub seen straight on inside the arched alcove, the chevron panel rising behind it and a tile arch framing the opening",
+    caption: "The alcove straight on: the arch frames the tub, and the chevron panel runs up the full height behind it.",
+  },
 };
 
 // Taller frames than the other project pages: these are phone photographs in
 // portrait, and the usual landscape crop would throw away most of each one.
-function Figure({ photo }: { photo: Photo }) {
+function Figure({ photo, wide = false }: { photo: Photo; wide?: boolean }) {
   return (
     <>
       <Img
@@ -65,7 +81,7 @@ function Figure({ photo }: { photo: Photo }) {
         sizes="(min-width: 768px) 66vw, 100vw"
         alt={photo.alt}
         loading="lazy"
-        className="mb-2 h-[420px] w-full rounded-sm object-cover sm:h-[560px]"
+        className={`mb-2 w-full rounded-sm object-cover ${wide ? "h-[260px] sm:h-[420px]" : "h-[420px] sm:h-[560px]"}`}
       />
       <p className="mt-2 mb-8 text-sm text-slate-500">{photo.caption}</p>
     </>
@@ -99,14 +115,14 @@ export default function BedroomBathroomAdditionPage() {
   const articleJson = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "A Bedroom and Bathroom Added to a Houston Home",
+    headline: "A Bedroom and Bathroom Added to a Hunters Creek Village Home",
     description: metadata.description,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     about: {
       "@type": "Service",
       name: "Home Additions",
-      areaServed: { "@type": "City", name: "Houston, TX" },
+      areaServed: { "@type": "City", name: "Hunters Creek Village, TX" },
     },
     mainEntityOfPage: `${BUSINESS.siteUrl}/projects/bedroom-bathroom-addition-houston`,
   };
@@ -127,8 +143,8 @@ export default function BedroomBathroomAdditionPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJson) }} />
 
       <PageHero
-        eyebrow="Project | Houston, TX"
-        title="A Bedroom and Bathroom Added to a Houston Home"
+        eyebrow="Project | Hunters Creek Village, TX"
+        title="A Bedroom and Bathroom Added to a Hunters Creek Village Home"
         subtitle="The tile is what people notice. The reason it still looks like that in five years is the part nobody photographs."
         ctaLabel="Calculate Your Addition Cost in 2 Minutes"
       />
@@ -138,7 +154,7 @@ export default function BedroomBathroomAdditionPage() {
           { name: "Home", href: "/" },
           { name: "Projects", href: "/projects" },
         ]}
-        current="A Bedroom and Bathroom Added to a Houston Home"
+        current="A Bedroom and Bathroom Added to a Hunters Creek Village Home"
       />
 
       <div className="mx-auto max-w-6xl px-5 pt-10">
@@ -158,7 +174,11 @@ export default function BedroomBathroomAdditionPage() {
           <div className="md:col-span-2 leading-relaxed text-slate-700">
             <h2 className="mb-4 text-xl font-bold text-[#0B1F3A]">What was added</h2>
             <p className="mb-5">
-              A bedroom and a full bathroom, added to a house that did not have them. That is one of the most
+              A bedroom and a full bathroom, added to a house in{" "}
+              <Link href="/locations/hunters-creek-village" className="text-[#0B1F3A] underline hover:no-underline">
+                Hunters Creek Village
+              </Link>{" "}
+              that did not have them. That is one of the most
               common{" "}
               <Link href="/services/home-additions" className="text-[#0B1F3A] underline hover:no-underline">
                 room additions in Houston
@@ -186,6 +206,8 @@ export default function BedroomBathroomAdditionPage() {
               linear drain set flush so the floor pattern runs through it without a break.
             </p>
             <Figure photo={photos.shower} />
+            <Figure photo={photos.bench} wide />
+            <Figure photo={photos.alcoveFront} />
             <Figure photo={photos.arch} />
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">
@@ -222,6 +244,12 @@ export default function BedroomBathroomAdditionPage() {
               That is the difference between an arch that reads as part of the building and one that reads as
               trim stuck on at the end.
             </p>
+            <p className="mb-5">
+              The tile around the arch was worked out the same way, ahead of time. The pieces were laid out dry on
+              the floor, cut to the curve and clipped together before any of them went on the wall, so the joints
+              lined up around the whole opening instead of being adjusted one tile at a time.
+            </p>
+            <Figure photo={photos.archTemplate} wide />
             <Figure photo={photos.tubWindow} />
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">Common questions</h2>
@@ -273,6 +301,11 @@ export default function BedroomBathroomAdditionPage() {
                 <li>
                   <Link href="/services/home-additions" className="text-[#0B1F3A] hover:text-orange-700">
                     Room additions in Houston →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/services/bathroom-remodeling" className="text-[#0B1F3A] hover:text-orange-700">
+                    Bathroom remodeling →
                   </Link>
                 </li>
                 <li>

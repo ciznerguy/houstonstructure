@@ -203,7 +203,7 @@ export default async function ServicePage({ params }: Props) {
 
           {(() => {
             const guide = GUIDES.find((g) => g.slug === SERVICE_TO_GUIDE_SLUG[service.slug]);
-            const projects = PROJECTS.filter((p) => p.serviceSlug === service.slug);
+            const projects = PROJECTS.filter((p) => p.serviceSlug === service.slug || p.alsoServiceSlugs?.includes(service.slug));
             if (!guide && !projects.length) return null;
             return (
               <>
@@ -302,7 +302,7 @@ export default async function ServicePage({ params }: Props) {
             );
           })()}
 
-          {PROJECTS.filter((p) => p.serviceSlug === service.slug).map((p) => (
+          {PROJECTS.filter((p) => p.serviceSlug === service.slug || p.alsoServiceSlugs?.includes(service.slug)).map((p) => (
             <Link
               key={p.slug}
               href={`/projects/${p.slug}`}
