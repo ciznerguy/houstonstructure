@@ -32,7 +32,7 @@ export default function CostEstimatorPage() {
           <p className="mt-4 leading-relaxed">
             For additions we apply a Houston factor of +8%, taken from Craftsman&rsquo;s{" "}
             <a
-              href="https://craftsman-book.com/national-building-cost-manual-book-2026"
+              href="https://craftsman-book.com/national-building-cost-manual-ebook-pdf-2026"
               target="_blank"
               rel="noopener"
               className="font-medium text-[#0B1F3A] underline"

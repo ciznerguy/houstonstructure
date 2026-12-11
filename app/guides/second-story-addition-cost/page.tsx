@@ -97,6 +97,7 @@ export default function SecondStoryAdditionCostGuidePage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Second Story Addition in Houston: What It Costs and What It Takes",
+    datePublished: "2026-09-14",
     description: metadata.description,
     dateModified: "2026-12-06",
     image: `${BUSINESS.siteUrl}/images/second-story-addition-cost-4-completed.jpg`,

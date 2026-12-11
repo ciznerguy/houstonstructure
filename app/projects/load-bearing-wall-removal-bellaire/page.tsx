@@ -107,6 +107,7 @@ export default function BellaireWallRemovalProjectPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Removing Three Load-Bearing Walls in Bellaire, TX",
+    datePublished: "2026-09-23",
     description: metadata.description,
     image: `${BUSINESS.siteUrl}${photos.after.src}`,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },

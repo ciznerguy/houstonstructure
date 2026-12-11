@@ -161,6 +161,7 @@ export default function HorizontalShowerPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Horizontal Shower in Houston: A Vichy-Style Tiled Lounger",
+    datePublished: "2026-11-27",
     description: metadata.description,
     image: `${BUSINESS.siteUrl}${photos.finished.src}`,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },

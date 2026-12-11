@@ -74,6 +74,7 @@ export default function KatySecondStoryProjectPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Second Story Addition in Katy, TX: A Farmhouse Primary Suite",
+    datePublished: "2026-09-22",
     description: metadata.description,
     image: `${BUSINESS.siteUrl}${photos.exterior.src}`,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },

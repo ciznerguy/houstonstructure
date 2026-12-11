@@ -93,6 +93,8 @@ export default function HoustonTownhomeProjectPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Adding 1,000 Square Feet Inside a Houston Townhome",
+    datePublished: "2026-10-04",
+    image: `${BUSINESS.siteUrl}/images/project-houston-townhome-1-attic.jpg`,
     description: metadata.description,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },

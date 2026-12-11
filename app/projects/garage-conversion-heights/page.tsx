@@ -83,6 +83,8 @@ export default function HeightsGarageConversionPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Garage Conversion in Houston Heights: A Guest Suite with a Media Room",
+    datePublished: "2026-09-30",
+    image: `${BUSINESS.siteUrl}/images/project-heights-garage-2-media-room.jpg`,
     description: metadata.description,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
