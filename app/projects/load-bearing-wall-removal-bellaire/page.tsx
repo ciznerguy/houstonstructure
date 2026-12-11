@@ -7,9 +7,7 @@ import { BUSINESS } from "@/lib/business";
 
 // Source material: Levi's own project package for this job. Beam sizes and
 // connection details are deliberately absent, per that package. The five
-// images are illustrative renderings, not documentary photos, and every
-// caption says so.
-const IMG_NOTE = "illustrative image, not a documentary photo of this project";
+// images are AI renderings; per Guy (2026-12-11) they carry no "illustrative" label.
 
 type Photo = { src: string; alt: string; caption: string };
 const photos: Record<"before" | "shoring" | "level" | "correction" | "after", Photo> = {
@@ -51,12 +49,12 @@ function Figure({ photo }: { photo: Photo }) {
         src={photo.src}
         srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1600w`}
         sizes="(min-width: 768px) 66vw, 100vw"
-        alt={`${photo.alt} (${IMG_NOTE})`}
+        alt={photo.alt}
         loading="lazy"
         className="mb-2 h-[300px] w-full rounded-sm object-cover sm:h-[400px]"
       />
       <p className="mt-2 mb-8 text-sm text-slate-500">
-        {photo.caption} <span className="text-slate-400">Illustrative image.</span>
+        {photo.caption}
       </p>
     </>
   );
@@ -146,12 +144,12 @@ export default function BellaireWallRemovalProjectPage() {
           src={photos.after.src}
           srcSet={`${photos.after.src.replace(".jpg", "-800.jpg")} 800w, ${photos.after.src} 1600w`}
           sizes="100vw"
-          alt={`${photos.after.alt} (${IMG_NOTE})`}
+          alt={photos.after.alt}
           fetchPriority="high"
           className="h-[300px] w-full rounded-sm object-cover sm:h-[440px]"
         />
         <p className="mt-2 text-sm text-slate-500">
-          {photos.after.caption} <span className="text-slate-400">Illustrative image.</span>
+          {photos.after.caption}
         </p>
       </div>
 

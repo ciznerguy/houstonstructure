@@ -191,7 +191,7 @@ export default async function ServicePage({ params }: Props) {
                     src={s.image.src}
                     srcSet={`${s.image.src.replace(".jpg", "-800.jpg")} 800w, ${s.image.src} 1600w`}
                     sizes="(min-width: 768px) 66vw, 100vw"
-                    alt={s.image.real ? s.image.alt : `${s.image.alt} (illustrative photo, not an actual job site)`}
+                    alt={s.image.real ? s.image.alt : `${s.image.alt}`}
                     loading="lazy"
                     className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
                   />
@@ -312,7 +312,7 @@ export default async function ServicePage({ params }: Props) {
                 <Img
                   plain={LBW30_FROZEN.includes(service.slug)}
                   src={p.image.replace(".jpg", "-800.jpg")}
-                  alt={`${p.title} (illustrative rendering, not a photo of the project)`}
+                  alt={p.title}
                   loading="lazy"
                   className="h-36 w-full object-cover"
                 />

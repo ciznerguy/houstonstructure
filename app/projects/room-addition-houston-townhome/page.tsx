@@ -17,7 +17,6 @@ const FACTS = {
   atticSqFt: "1,000",
 };
 
-const IMG_NOTE = "illustrative rendering, not a photo of the project";
 
 type Photo = { src: string; alt: string; caption: string };
 const photos: Record<"attic" | "studio" | "shower" | "beam", Photo> = {
@@ -50,12 +49,12 @@ function Figure({ photo }: { photo: Photo }) {
         src={photo.src}
         srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1024w`}
         sizes="(min-width: 768px) 66vw, 100vw"
-        alt={`${photo.alt} (${IMG_NOTE})`}
+        alt={photo.alt}
         loading="lazy"
         className="mb-2 h-[280px] w-full rounded-sm object-cover sm:h-[380px]"
       />
       <p className="mt-2 mb-8 text-sm text-slate-500">
-        {photo.caption} <span className="text-slate-400">Illustrative rendering.</span>
+        {photo.caption}
       </p>
     </>
   );
@@ -140,12 +139,12 @@ export default function HoustonTownhomeProjectPage() {
           src={photos.attic.src}
           srcSet={`${photos.attic.src.replace(".jpg", "-800.jpg")} 800w, ${photos.attic.src} 1024w`}
           sizes="100vw"
-          alt={`${photos.attic.alt} (${IMG_NOTE})`}
+          alt={photos.attic.alt}
           fetchPriority="high"
           className="h-[300px] w-full rounded-sm object-cover sm:h-[420px]"
         />
         <p className="mt-2 text-sm text-slate-500">
-          {photos.attic.caption} <span className="text-slate-400">Illustrative rendering.</span>
+          {photos.attic.caption}
         </p>
       </div>
 

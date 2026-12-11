@@ -17,7 +17,6 @@ const FACTS = {
   program: "Guest bedroom, media room and a full bathroom",
 };
 
-const IMG_NOTE = "illustrative rendering, not a photo of the project";
 
 type Photo = { src: string; alt: string; caption: string };
 const photos: Record<"before" | "during" | "bedroom" | "media" | "bath", Photo> = {
@@ -59,12 +58,12 @@ function Figure({ photo }: { photo: Photo }) {
         src={photo.src}
         srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1600w`}
         sizes="(min-width: 768px) 66vw, 100vw"
-        alt={`${photo.alt} (${IMG_NOTE})`}
+        alt={photo.alt}
         loading="lazy"
         className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
       />
       <p className="mt-2 mb-8 text-sm text-slate-500">
-        {photo.caption} <span className="text-slate-400">Illustrative rendering.</span>
+        {photo.caption}
       </p>
     </>
   );
@@ -118,12 +117,12 @@ export default function HeightsGarageConversionPage() {
           src={photos.before.src}
           srcSet={`${photos.before.src.replace(".jpg", "-800.jpg")} 800w, ${photos.before.src} 1600w`}
           sizes="100vw"
-          alt={`${photos.before.alt} (${IMG_NOTE})`}
+          alt={photos.before.alt}
           fetchPriority="high"
           className="h-[320px] w-full rounded-sm object-cover sm:h-[460px]"
         />
         <p className="mt-2 text-sm text-slate-500">
-          {photos.before.caption} <span className="text-slate-400">Illustrative rendering.</span>
+          {photos.before.caption}
         </p>
       </div>
 

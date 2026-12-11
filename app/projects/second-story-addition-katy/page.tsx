@@ -17,7 +17,6 @@ const FACTS = {
   addedSqFt: "500",
 };
 
-const IMG_NOTE = "illustrative rendering, not a photo of the project";
 
 export const metadata: Metadata = {
   title: "Second Story Addition in Katy, TX",
@@ -59,12 +58,12 @@ function Figure({ photo }: { photo: Photo }) {
         src={photo.src}
         srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1600w`}
         sizes="(min-width: 768px) 66vw, 100vw"
-        alt={`${photo.alt} (${IMG_NOTE})`}
+        alt={photo.alt}
         loading="lazy"
         className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
       />
       <p className="mt-2 mb-8 text-sm text-slate-500">
-        {photo.caption} <span className="text-slate-400">Illustrative rendering.</span>
+        {photo.caption}
       </p>
     </>
   );
@@ -106,12 +105,12 @@ export default function KatySecondStoryProjectPage() {
           src={photos.exterior.src}
           srcSet={`${photos.exterior.src.replace(".jpg", "-800.jpg")} 800w, ${photos.exterior.src} 1600w`}
           sizes="100vw"
-          alt={`${photos.exterior.alt} (${IMG_NOTE})`}
+          alt={photos.exterior.alt}
           fetchPriority="high"
           className="h-[320px] w-full rounded-sm object-cover sm:h-[460px]"
         />
         <p className="mt-2 text-sm text-slate-500">
-          {photos.exterior.caption} <span className="text-slate-400">Illustrative rendering.</span>
+          {photos.exterior.caption}
         </p>
       </div>
 

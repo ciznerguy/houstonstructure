@@ -37,7 +37,7 @@ export default function ProjectsPage() {
                     src={p.image}
                     srcSet={`${p.image.replace(".jpg", "-800.jpg")} 800w, ${p.image} 1600w`}
                     sizes="(min-width: 640px) 50vw, 100vw"
-                    alt={`${p.title} (illustrative rendering, not a photo of the project)`}
+                    alt={p.title}
                     className="h-56 w-full object-cover"
                   />
                 )}

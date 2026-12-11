@@ -295,7 +295,7 @@ export default function HomeAdditionQuestionsGuidePage() {
                       src="/images/room-addition-case-study-2-foundation-forms.jpg"
                       srcSet="/images/room-addition-case-study-2-foundation-forms-800.jpg 800w, /images/room-addition-case-study-2-foundation-forms.jpg 1600w"
                       sizes="(min-width: 768px) 66vw, 100vw"
-                      alt="Wooden forms and a rebar grid staked out for a new room addition foundation next to the existing house (illustrative photo, not an actual job site)"
+                      alt="Wooden forms and a rebar grid staked out for a new room addition foundation next to the existing house"
                       loading="lazy"
                       className="mt-2 mb-2 h-[280px] w-full rounded-sm object-cover sm:h-[380px]"
                     />

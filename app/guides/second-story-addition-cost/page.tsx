@@ -231,7 +231,7 @@ export default function SecondStoryAdditionCostGuidePage() {
               src="/images/second-story-addition-cost-1-before.jpg"
               srcSet="/images/second-story-addition-cost-1-before-800.jpg 800w, /images/second-story-addition-cost-1-before.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="The existing single-story home before any work begins (illustrative photo, not an actual job site)"
+              alt="The existing single-story home before any work begins"
               className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
             />
             <p className="mt-2 mb-8 text-sm text-slate-500">
@@ -368,7 +368,7 @@ export default function SecondStoryAdditionCostGuidePage() {
                     src={photo.src}
                     srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1600w`}
                     sizes="(min-width: 640px) 50vw, 100vw"
-                    alt={`${photo.caption} (illustrative photo, not an actual job site)`}
+                    alt={`${photo.caption}`}
                     className="h-[220px] w-full rounded-sm object-cover"
                   />
                   <p className="mt-2 text-sm text-slate-600">{photo.caption}</p>
@@ -565,7 +565,7 @@ export default function SecondStoryAdditionCostGuidePage() {
               src="/images/second-story-addition-cost-4-completed.jpg"
               srcSet="/images/second-story-addition-cost-4-completed-800.jpg 800w, /images/second-story-addition-cost-4-completed.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="The finished second story, brick-matched to the original house (illustrative photo, not an actual job site)"
+              alt="The finished second story, brick-matched to the original house"
               className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
             />
             <p className="mt-2 mb-8 text-sm text-slate-500">

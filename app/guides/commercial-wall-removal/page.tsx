@@ -101,7 +101,7 @@ export default function CommercialWallRemovalGuidePage() {
               src="/images/commercial-wall-removal-1-before.jpg"
               srcSet="/images/commercial-wall-removal-1-before-800.jpg 800w, /images/commercial-wall-removal-1-before.jpg 1024w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="Engineer evaluating a full-height partition wall inside an empty Houston commercial tenant space with a drop ceiling and glass storefront (illustrative photo, not an actual job site)"
+              alt="Engineer evaluating a full-height partition wall inside an empty Houston commercial tenant space with a drop ceiling and glass storefront"
               fetchPriority="high"
               className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
             />
@@ -227,7 +227,7 @@ export default function CommercialWallRemovalGuidePage() {
                     src={photo.src}
                     srcSet={`${photo.src.replace(".jpg", "-800.jpg")} 800w, ${photo.src} 1600w`}
                     sizes="(min-width: 640px) 50vw, 100vw"
-                    alt={`${photo.caption} (illustrative photo, not an actual job site)`}
+                    alt={`${photo.caption}`}
                     className="h-[220px] w-full rounded-sm object-cover"
                   />
                   <p className="mt-2 text-sm text-slate-600">{photo.caption}</p>
@@ -271,7 +271,7 @@ export default function CommercialWallRemovalGuidePage() {
               src="/images/commercial-wall-removal-4-finished.jpg"
               srcSet="/images/commercial-wall-removal-4-finished-800.jpg 800w, /images/commercial-wall-removal-4-finished.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="Finished open commercial floor in Houston after a partition wall removal, with the beam enclosed in a drywall soffit and the drop ceiling reinstalled (illustrative photo, not an actual job site)"
+              alt="Finished open commercial floor in Houston after a partition wall removal, with the beam enclosed in a drywall soffit and the drop ceiling reinstalled"
               className="mb-2 h-[320px] w-full rounded-sm object-cover sm:h-[420px]"
             />
             <p className="mt-2 mb-8 text-sm text-slate-500">

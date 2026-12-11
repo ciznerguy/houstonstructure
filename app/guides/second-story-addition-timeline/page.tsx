@@ -140,7 +140,7 @@ export default function SecondStoryTimelinePage() {
               src="/images/project-katy-second-story-1-exterior.jpg"
               srcSet="/images/project-katy-second-story-1-exterior-800.jpg 800w, /images/project-katy-second-story-1-exterior.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="One-story brick home in Katy, Texas with a new second story in white board-and-batten siding (illustrative rendering, not a photo of the project)"
+              alt="One-story brick home in Katy, Texas with a new second story in white board-and-batten siding"
               loading="lazy"
               className="mt-8 mb-2 h-[280px] w-full rounded-sm object-cover sm:h-[380px]"
             />

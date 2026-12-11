@@ -251,7 +251,7 @@ export default async function LocationPage({ params }: Props) {
                 {p.image && (
                   <Img
                     src={p.image.replace(".jpg", "-800.jpg")}
-                    alt={`${p.title} (illustrative rendering, not a photo of the project)`}
+                    alt={p.title}
                     loading="lazy"
                     className="h-36 w-full object-cover"
                   />

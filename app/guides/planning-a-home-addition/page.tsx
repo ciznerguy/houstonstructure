@@ -130,7 +130,7 @@ export default function HomeAdditionGuidePage() {
               src="/images/room-addition-case-study-3-tie-in-detail.jpg"
               srcSet="/images/room-addition-case-study-3-tie-in-detail-800.jpg 800w, /images/room-addition-case-study-3-tie-in-detail.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="Steel dowels connecting the existing concrete foundation to the new addition's foundation (illustrative photo, not an actual job site)"
+              alt="Steel dowels connecting the existing concrete foundation to the new addition's foundation"
               loading="lazy"
               className="mt-8 mb-2 h-[280px] w-full rounded-sm object-cover sm:h-[380px]"
             />

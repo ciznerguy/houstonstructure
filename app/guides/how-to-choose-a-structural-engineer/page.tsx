@@ -105,7 +105,7 @@ export default function HowToChooseAStructuralEngineerPage() {
               src="/images/room-addition-case-study-1-site-evaluation.jpg"
               srcSet="/images/room-addition-case-study-1-site-evaluation-800.jpg 800w, /images/room-addition-case-study-1-site-evaluation.jpg 1600w"
               sizes="(min-width: 768px) 66vw, 100vw"
-              alt="Structural engineer checking the soil at the edge of a Houston home's foundation with a probe (illustrative photo, not an actual job site)"
+              alt="Structural engineer checking the soil at the edge of a Houston home's foundation with a probe"
               loading="lazy"
               className="mt-8 mb-2 h-[280px] w-full rounded-sm object-cover sm:h-[380px]"
             />

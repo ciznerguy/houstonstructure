@@ -1365,7 +1365,7 @@ export const SERVICES: Service[] = [
     name: "Home Additions",
     shortName: "Home Additions",
     image: "/images/home-additions.jpg",
-    imageAlt: "Kitchen mid-renovation during a Houston home addition project, with cabinets installed and surfaces protected in plastic sheeting (illustrative photo, not an actual job site)",
+    imageAlt: "Kitchen mid-renovation during a Houston home addition project, with cabinets installed and surfaces protected in plastic sheeting",
     summary:
       "Engineering and licensed construction for room additions, sized to what your existing foundation and framing can actually support.",
     description: [
@@ -1536,7 +1536,7 @@ export const SERVICES: Service[] = [
     name: "Load-Bearing Wall Assessment & Removal",
     shortName: "Load-Bearing Walls",
     image: "/images/load-bearing-wall-removal.jpg",
-    imageAlt: "Interior room in a Houston home with adjustable steel shoring props supporting the ceiling during a load-bearing wall removal (illustrative photo, not an actual job site)",
+    imageAlt: "Interior room in a Houston home with adjustable steel shoring props supporting the ceiling during a load-bearing wall removal",
     summary:
       "Find out whether a wall is actually load-bearing, and get the engineer's letter and beam sizing you need before it comes out.",
     description: [
@@ -1718,7 +1718,7 @@ export const SERVICES: Service[] = [
     name: "Steel Beam Installation",
     shortName: "Steel Beam Installation",
     image: "/images/steel-beam-installation.jpg",
-    imageAlt: "Worker installing rebar reinforcement in an exposed ceiling opening with steel props during a steel beam installation in Houston (illustrative photo, not an actual job site)",
+    imageAlt: "Worker installing rebar reinforcement in an exposed ceiling opening with steel props during a steel beam installation in Houston",
     summary:
       "Engineered and installed steel beams for load-bearing wall removals, additions, and structural upgrades.",
     seoDescription:
@@ -1951,7 +1951,7 @@ export const SERVICES: Service[] = [
     seoDescription:
       "Kitchen design and remodeling in Houston, designed and built by one team, with a high-end finish at a fair price, including open kitchens where a wall comes out.",
     image: "/images/load-bearing-wall-removal-3-finished-flush-beam.jpg",
-    imageAlt: "Open kitchen and family room in a Houston home with a large island, oak flooring and a flat ceiling where a wall once stood (illustrative rendering, not an actual job site)",
+    imageAlt: "Open kitchen and family room in a Houston home with a large island, oak flooring and a flat ceiling where a wall once stood",
     summary:
       "We design your kitchen and build it, with a high-end finish at a price that makes sense, from a cabinet and counter refresh to an open kitchen where a wall comes out.",
     description: [
@@ -2187,7 +2187,7 @@ export const SERVICES: Service[] = [
     seoTitle: "Garage Conversion in Houston: Permits, Costs & Structure",
     image: "/images/garage-1-before.jpg",
     imageAlt:
-      "An empty two-car garage with the door open and a bare concrete slab, before conversion (illustrative rendering, not an actual job site)",
+      "An empty two-car garage with the door open and a bare concrete slab, before conversion",
     summary:
       "Turning a garage into living space is a structural change before it is a finish job. We handle the slab, the header, and the permit, and we build it too.",
     description: [
@@ -2244,7 +2244,7 @@ export const SERVICES: Service[] = [
         ],
         image: {
           src: "/images/garage-2-framing.jpg",
-          alt: "The same garage mid-conversion, with the door opening framed in and a raised wood subfloor being built over the concrete slab (illustrative rendering, not an actual job site)",
+          alt: "The same garage mid-conversion, with the door opening framed in and a raised wood subfloor being built over the concrete slab",
           caption:
             "The raised subfloor going in over the original slab. It solves the moisture and the elevation difference at once, and it costs you ceiling height.",
         },
@@ -2276,7 +2276,7 @@ export const SERVICES: Service[] = [
         ],
         image: {
           src: "/images/garage-3-finished.jpg",
-          alt: "The same garage finished as a bright home office and guest room, with a window where the garage door used to be (illustrative rendering, not an actual job site)",
+          alt: "The same garage finished as a bright home office and guest room, with a window where the garage door used to be",
           caption:
             "The same space finished. The wall where the door was now carries a window, and the floor sits level with the rest of the house.",
         },
@@ -2322,7 +2322,7 @@ export const SERVICES: Service[] = [
     name: "General Contracting",
     shortName: "General Contracting",
     image: "/images/general-contracting.jpg",
-    imageAlt: "Construction worker in a hard hat drilling into a wood beam on a Houston home under construction (illustrative photo, not an actual job site)",
+    imageAlt: "Construction worker in a hard hat drilling into a wood beam on a Houston home under construction",
     summary:
       "Licensed and insured general contracting from the same firm that engineers the fix, so the plan and the build stay in sync.",
     description: [
@@ -2517,7 +2517,7 @@ export const SERVICES: Service[] = [
     name: "Commercial Buildouts & Tenant Improvements",
     shortName: "Commercial & TI",
     image: "/images/commercial-buildouts.jpg",
-    imageAlt: "Contractor drilling into a structural beam on a commercial buildout job site in Houston (illustrative photo, not an actual job site)",
+    imageAlt: "Contractor drilling into a structural beam on a commercial buildout job site in Houston",
     summary:
       "Structural engineering and licensed construction for tenant improvements and commercial buildouts across the Houston metro.",
     description: [
@@ -2685,7 +2685,7 @@ export const SERVICES: Service[] = [
     name: "Structural Repairs",
     shortName: "Structural Repairs",
     image: "/images/structural-repairs.jpg",
-    imageAlt: "Contractor reinforcing a sagging ceiling beam with temporary shoring during a structural repair in Houston (illustrative photo, not an actual job site)",
+    imageAlt: "Contractor reinforcing a sagging ceiling beam with temporary shoring during a structural repair in Houston",
     summary:
       "Repair and reinforcement for load-bearing walls, framing, beams, and other structural elements beyond the foundation.",
     description: [
@@ -2855,7 +2855,7 @@ export const SERVICES: Service[] = [
     name: "Foundation Repair",
     shortName: "Foundation Repair",
     image: "/images/foundation-repair.jpg",
-    imageAlt: "Technician servicing hydraulic push piers under a cracked brick foundation during a Houston foundation repair (illustrative photo, not an actual job site)",
+    imageAlt: "Technician servicing hydraulic push piers under a cracked brick foundation during a Houston foundation repair",
     summary:
       "Engineer-directed foundation repair for slab, pier-and-beam, and post-tension foundations affected by Houston's shifting clay soils.",
     description: [
@@ -3017,7 +3017,7 @@ export const SERVICES: Service[] = [
     name: "Structural Inspections & Engineering Reports",
     shortName: "Inspections & Reports",
     image: "/images/inspections-reports.jpg",
-    imageAlt: "Inspector in a Houston home's attic documenting roof framing conditions with a moisture meter and clipboard (illustrative photo, not an actual job site)",
+    imageAlt: "Inspector in a Houston home's attic documenting roof framing conditions with a moisture meter and clipboard",
     summary:
       "Sealed structural inspection reports for real estate transactions, insurance claims, permitting, and pre-purchase due diligence.",
     description: [
@@ -3178,7 +3178,7 @@ export const SERVICES: Service[] = [
     name: "Structural Engineering Consulting",
     shortName: "Structural Consulting",
     image: "/images/consulting.jpg",
-    imageAlt: "Structural engineer reviewing a structural drawing on a Houston job site while a foundation repair is underway in the background (illustrative photo, not an actual job site)",
+    imageAlt: "Structural engineer reviewing a structural drawing on a Houston job site while a foundation repair is underway in the background",
     summary:
       "Design and forensic consulting for additions, renovations, new construction, and disputes involving structural work.",
     description: [
