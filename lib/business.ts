@@ -1369,6 +1369,7 @@ export const SERVICES: Service[] = [
     summary:
       "Engineering and licensed construction for room additions, sized to what your existing foundation and framing can actually support.",
     description: [
+      "We design and build home additions across Houston: a family room or primary suite on the ground floor, a bump-out that opens the kitchen to the yard, a garage turned into living space, or a casita out back. One licensed team does the engineering, pulls the permit and builds it, so the plans and the crew never disagree.",
       "A ground-floor addition changes the load on the house it joins: the framing, the foundation, sometimes the soil itself. We start by engineering the load path from the new construction down to the foundation, then size the framing and footings to match. If you are thinking of building up instead, our guide to the cost of a [second story addition in Houston](/guides/second-story-addition-cost) covers that.",
       "Because we're licensed and insured to build as well as design, we can carry the addition through construction ourselves, from the structural work through completion, rather than handing our own calculations to a separate contractor.",
       "This is also where a lot of older Houston homes run into trouble. A foundation built for a single-story house wasn't engineered for a second floor, and confirming it can take the new load, or reinforcing it so it can, is the first real step before any addition begins.",

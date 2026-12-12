@@ -164,7 +164,12 @@ export default function HoustonAdditionPermitsPage() {
             </p>
             <p className="mb-5">
               We prepare the structural drawings for additions across all of these places, so we deal with the
-              differences every week. This page puts them side by side.
+              differences every week. This page puts them side by side. The rest of the process, from the first
+              visit to the final inspection, is on our page about{" "}
+              <Link href="/services/home-additions" className={link}>
+                home additions in Houston
+              </Link>
+              .
             </p>
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">Three things to settle before anyone draws</h2>

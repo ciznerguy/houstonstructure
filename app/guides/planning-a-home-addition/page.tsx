@@ -152,7 +152,14 @@ export default function HomeAdditionGuidePage() {
               soil bearing capacity of the original, and how the two connect
               without creating a differential settlement problem down the
               road, one side of the house settling at a different rate than
-              the other.
+              the other. It is the first thing we check on every{" "}
+              <Link
+                href="/services/home-additions"
+                className="text-[#0B1F3A] underline hover:no-underline"
+              >
+                home addition in Houston
+              </Link>{" "}
+              that we design and build.
             </p>
             <p className="mb-5">
               For a second-story addition, it&rsquo;s a bigger question. The

@@ -154,7 +154,7 @@ const groups: Group[] = [
         q: "How long does an addition take from first call to finished?",
         a: [
           "Plan in three parts. Design and engineering take a few weeks. Permitting adds anywhere from a few days to a couple of months depending on the city and whether you are in a floodplain. Construction runs from about two months for a modest ground-floor addition to four months or more for a second story.",
-          "The delays that actually happen are rarely structural. They are permit review cycles, HOA approvals, and finish materials ordered too late. All three are avoidable by starting them earlier than feels necessary.",
+          "The delays that actually happen are rarely structural. They are permit review cycles, HOA approvals, and finish materials ordered too late. All three are avoidable by starting them earlier than feels necessary. The steps are laid out in order on our page about [home additions in Houston](/services/home-additions).",
         ],
       },
       {
