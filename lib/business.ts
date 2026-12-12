@@ -1631,6 +1631,7 @@ export const SERVICES: Service[] = [
           "When a contractor is building from our letter, a few things make the handoff clean. We're happy to talk to them directly, before the bid or during the work, and we'd rather answer a question than have someone guess. When the framing is open and something doesn't match the drawing, a call to us is a five-minute fix instead of a problem that gets covered up.",
           "If you're collecting bids on the letter, they should all be pricing the same beam, the same posts, and the same shoring. A bid that's dramatically lower than the others is usually leaving something out, most often the shoring or the finish work. A bid that proposes a different beam than the one specified needs to come back to us before it's accepted, because the letter is only valid for what it says.",
           "One more thing worth knowing: some contractors will offer to skip the engineer and \"just put in a header.\" That's the sentence that produces most of the sagging-ceiling repairs we do a few years later. A contractor who wants the letter before starting is the one to hire.",
+          "You also don't need a separate contractor at all. We are licensed and insured to build as well as engineer, so the same company that sizes the beam can shore the floor above, take the wall out, set the beam and close up the ceiling. Our crews work across Houston, Katy, Sugar Land, Cypress and Pearland, and one call covers the drawings, the permit and the removal.",
         ],
       },
       {
