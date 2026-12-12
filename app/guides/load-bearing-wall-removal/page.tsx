@@ -95,7 +95,15 @@ export default function LoadBearingWallGuidePage() {
               floor, cracked drywall, a door that suddenly won&rsquo;t close
               right. Get it right, and removing the wall is often a quick,
               well-defined job that adds real value to the house without
-              adding real risk.
+              adding real risk. This guide explains how the question gets
+              answered. If you already know the wall has to go, our page on{" "}
+              <Link
+                href="/services/load-bearing-wall-removal"
+                className="text-[#0B1F3A] underline hover:no-underline"
+              >
+                load-bearing wall removal in Houston
+              </Link>{" "}
+              covers how we engineer and do the work.
             </p>
             <p className="mb-5">
               This comes up constantly with older Houston homes built in the
