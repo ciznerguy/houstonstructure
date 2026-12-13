@@ -431,6 +431,13 @@ export const SERVICE_AREAS: ServiceArea[] = [
         ],
       },
       {
+        heading: "Adding a room upstairs in Bellaire",
+        paragraphs: [
+          "Bellaire lots are small, and many of the original houses were built in the 1940s and 1950s with framing sized to the standards of that time. For an owner who needs another bedroom, a room or a floor above is often the only direction left, and the first question is what the existing walls and slab can carry.",
+          "Because Bellaire has its own building department, the limits on height and lot coverage are the city's, not Houston's. We check them before a design is drawn, so the plans are not reworked after the city responds. The process is laid out on our page about [building a second story](/services/second-story-addition).",
+        ],
+      },
+      {
         heading: "Permits and the Bellaire building department",
         paragraphs: [
           "Structural alterations in Bellaire need a permit from the city, and the city expects sealed drawings or a stamped letter from a Texas licensed engineer for anything that changes how the house carries load. That includes removing a wall, adding a room, raising the house, and widening an opening in an exterior wall.",
@@ -625,6 +632,13 @@ export const SERVICE_AREAS: ServiceArea[] = [
         ],
       },
       {
+        heading: "Second story additions in The Woodlands",
+        paragraphs: [
+          "A second floor is the addition the review committees look at hardest, because it changes what the neighbors see and how much of the tree line shows from the street. Plan on submitting elevations that show the new roof line against the existing one, and allow time for comments. A resubmittal after the committee responds can add weeks before anything is permitted.",
+          "On the structural side the questions are the same as anywhere. What can the slab and the bearing walls under the new floor carry, where will the stair go, and can the roof be opened without disturbing the framing that stays? We work through those first so the drawings that go to the committee are ones that can be built. The steps are laid out on our page about [building a second story](/services/second-story-addition).",
+        ],
+      },
+      {
         heading: "Structural repairs in The Woodlands",
         paragraphs: [
           "Pine roots and dry summers move soil, and over decades that movement shows up above the slab as well as in it: doors that bind, a header sagging over a wide opening, cracks that follow a beam line. When something in the house has moved, we work out what is carrying the load now and design the repair. More on [structural repairs in The Woodlands](/services/structural-repairs) and the rest of the Houston area.",
@@ -715,6 +729,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
           "Lots in Katy's master-planned sections are not large, and the setbacks in most of these communities leave little room to build outward. That pushes homeowners who need more space toward going up, and [adding a second story](/services/second-story-addition) is one of the more common requests we get here.",
           "The foundation is the first question, not the last. A single-story Katy house was built to carry one floor and one roof, so the slab, the footings, and the bearing walls all have to be checked against the new load before an architect draws anything. Sometimes the existing structure carries it as built. Sometimes it needs reinforcement, and it is far cheaper to learn that at the start than after plans are done.",
           "We documented one of these from the first evaluation through framing, including what the existing slab turned out to be able to carry: [a second story addition on a Katy farmhouse](/projects/second-story-addition-katy). For the wider numbers, our guide to a [second story addition in Houston](/guides/second-story-addition-cost) lays out the ranges we see across the metro.",
+          "Not every Katy lot is too tight to build out. Where the setback allows it, a ground-floor addition off the back or the side is often simpler than a second floor, because the existing walls are not asked to carry anything new. The new slab still has to be tied to the old one, and the footing depth has to suit the soil, which is the same check we do before going up. If you are weighing the two, the [Katy second story project](/projects/second-story-addition-katy) shows what that first evaluation looked like on one house.",
         ],
       },
       {
@@ -796,6 +811,13 @@ export const SERVICE_AREAS: ServiceArea[] = [
           "The two structural projects we are asked about most in Cypress are taking out a wall between the kitchen and living area, and adding space. In a two-story production home the kitchen wall is frequently carrying the floor above, which moves the beam from engineered lumber toward steel and brings columns and footings into the job. More on that here: [load-bearing wall removal](/services/load-bearing-wall-removal).",
           "For added space, lot sizes in the newer Cypress communities are tight enough that going up often makes more sense than going out. Whether that is possible comes down to what the existing slab and bearing walls can carry, which is a measurement rather than an opinion. We cover the process on our pages about [building a second story](/services/second-story-addition) and [home additions](/services/home-additions).",
           "Because there is generally no county plan review standing behind this work in unincorporated Cypress, the sealed letter is worth having even where nobody is going to ask you for it. It is what your contractor builds to, and it is what you can show a future buyer.",
+        ],
+      },
+      {
+        heading: "Adding a second story in Cypress",
+        paragraphs: [
+          "Many Cypress homes were built in the 2000s and 2010s, and a lot of them sit on post-tension slabs. That shapes how a second floor is planned. The cables in the slab cannot be cut or drilled, so any new column, post or wall that lands on the slab needs the cable layout found first, and the new load has to reach the ground without relying on cutting into it.",
+          "Most Cypress neighborhoods also have an HOA with an architectural review process, so the elevations go to the committee before work starts. We prepare the structural drawings so they work for the permit and the HOA review together. For the full sequence from the first visit to the finished floor, see our page on [building a second story](/services/second-story-addition).",
         ],
       },
       {
@@ -1039,6 +1061,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
         paragraphs: [
           "Lots in Sugar Land's big communities were laid out tight, and in First Colony a good number back onto a lake or a greenbelt, which leaves little room behind the house. That pushes owners who need more space in one of two directions: a modest room on the back where the setback allows it, or a second floor over part of the house.",
           "The City of Sugar Land will want stamped structural drawings for either one, and the HOA will want to see how the addition looks from the street and from next door. We prepare the structure so it works for both reviews at once. For a second floor, the first job is checking what the existing slab and bearing walls can carry. Our guide to a [second story addition in Houston](/guides/second-story-addition-cost) covers what that check involves and the price ranges we see, and the [Katy second story project](/projects/second-story-addition-katy) follows one a few miles away from the first evaluation through framing.",
+          "A room on the back adds a second foundation question. The new floor has to be tied to the existing slab so the two parts do not settle at different rates, and in Sugar Land's clay that usually means steel dowels into the old slab edge and a footing sized for the soil under the new section rather than copied from the old one. In First Colony, talk to the HOA before the drawings are final. Committees there often want the roof line and exterior materials to match the existing house, and a change after the structure is designed costs more than a conversation at the start.",
         ],
       },
       {
@@ -1200,6 +1223,7 @@ export type Service = {
     heading: string;
     paragraphs: string[];
     bullets?: string[];
+    subsections?: { heading: string; paragraphs: string[] }[];
     // real: a photograph from an actual job, so the alt text is not given
     // the "illustrative photo" suffix the renderings carry.
     image?: { src: string; alt: string; caption: string; real?: boolean };
@@ -2732,6 +2756,15 @@ export const SERVICES: Service[] = [
           alt: "Engineer in a Houston attic holding a string line along the top of a wood beam that has sagged over the years, with the ceiling joists dipping with it",
           caption: "A string line along the beam shows the sag that a level ceiling used to hide.",
         },
+        subsections: [
+          {
+            heading: "Repairing a sagging or cracked beam",
+            paragraphs: [
+              "How a beam is repaired depends on how far it has moved and why. If the wood is sound and has only deflected, a sister beam or a new support post can take the load. If it has split along the grain, rotted at a bearing end or been notched for plumbing, it is usually replaced with an engineered beam sized for the actual load, with the weight carried on temporary shoring while the work is done.",
+              "Before anything is cut, we find out what loaded the beam beyond its size: a wall removed below, a heavier roof, or water damage that softened the bearing. Replacing the beam without that answer means it sags again in a few years.",
+            ],
+          },
+        ],
       },
       {
         heading: "How we figure out what's actually wrong",

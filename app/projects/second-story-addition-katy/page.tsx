@@ -173,6 +173,15 @@ export default function KatySecondStoryProjectPage() {
 
             <CostEstimatorCTA label="Calculate Your Addition Cost in 2 Minutes" className="mb-8 flex w-full py-4" />
 
+            <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">Why the owners chose a second story room addition over building out</h2>
+            <p className="mb-5">
+              The owners looked at building out first. With the yard they had, a ground-floor addition would have taken most of it and needed a new foundation tied into the old one, while a room above used the footprint the house already had. That is the trade on many Katy lots, and it is why the suite went on top. For the ground-floor side of the same decision, see our{" "}
+              <Link href="/locations/katy" className="text-[#0B1F3A] underline hover:no-underline">
+                Katy page
+              </Link>
+              .
+            </p>
+
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">What it took underneath</h2>
             <p className="mb-5">
               A house built as a single story was built to carry one roof. Adding a floor on top means the walls, the

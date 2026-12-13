@@ -82,7 +82,14 @@ export default function HomeAdditionGuidePage() {
               carry that new weight, usually comes up last, if it comes up at
               all. That order is backwards, and it&rsquo;s the single biggest
               reason addition projects run into expensive surprises
-              mid-construction.
+              mid-construction. Our page on a{" "}
+              <Link
+                href="/services/home-additions"
+                className="text-[#0B1F3A] underline hover:no-underline"
+              >
+                house addition in Houston
+              </Link>{" "}
+              lists the steps in order, from the first evaluation to the final inspection.
             </p>
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">

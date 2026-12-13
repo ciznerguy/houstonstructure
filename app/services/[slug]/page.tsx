@@ -198,6 +198,16 @@ export default async function ServicePage({ params }: Props) {
                   <p className="mt-2 mb-8 text-sm text-slate-500">{s.image.caption}</p>
                 </>
               )}
+              {s.subsections?.map((sub) => (
+                <div key={sub.heading}>
+                  <h3 className="mt-6 mb-3 text-lg font-semibold text-[#0B1F3A]">{sub.heading}</h3>
+                  {sub.paragraphs.map((p, i) => (
+                    <p key={i} className="mb-5">
+                      {renderInline(p)}
+                    </p>
+                  ))}
+                </div>
+              ))}
             </div>
           ))}
 
