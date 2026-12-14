@@ -1344,6 +1344,13 @@ export const SERVICES: Service[] = [
         ],
       },
       {
+        heading: "Two-story addition or second story addition?",
+        paragraphs: [
+          "People use both terms for the same job. A two-story addition usually means a new two-level wing built beside the house, while a second story addition puts a floor on top of the rooms you already have. Contractors, cities and homeowners mix the words up, so it is worth saying which one you mean before anyone prices it.",
+          "The difference matters because the structure is different. A two-level wing starts with new footings and a new frame, so the existing house is mostly left alone. Going up over an existing house means the walls and footings you already have have to carry a new floor, which is why we check them first. If you are not sure which fits your lot, tell us what you want the space to do and we will say which way is simpler to build.",
+        ],
+      },
+      {
         heading: "How the project runs",
         paragraphs: [
           "Site visit and feasibility, usually within the week of your call. Structural design and drawings for the reinforcement and the new framing, a couple of weeks. Permit, which varies from days to a couple of months depending on the city and the flood zone. Reinforcement work downstairs. Then the roof-off and the new floor, then the finish work.",
@@ -2572,7 +2579,7 @@ export const SERVICES: Service[] = [
           "The items that come up most often in Houston TI work:",
         ],
         bullets: [
-          "Openings in demising walls, exterior walls, and the occasional interior bearing line, to combine suites, add a storefront, or widen a pass-through.",
+          "Openings in demising walls, exterior walls, and the occasional interior bearing line (our guide to [commercial wall removal](/guides/commercial-wall-removal) covers how those are approached), to combine suites, add a storefront, or widen a pass-through.",
           "Rooftop equipment: HVAC units, kitchen exhaust fans, and condensers set on bar joist or metal deck roofs that need reinforcing or a frame between joists.",
           "Floor loads: commercial kitchen equipment, walk-in coolers, dental and medical chairs, imaging equipment, fitness racks, compact shelving, and safes on slabs or on elevated floors.",
           "Mezzanines, new or existing: storage platforms, office mezzanines, and the stairs and guards that go with them.",
