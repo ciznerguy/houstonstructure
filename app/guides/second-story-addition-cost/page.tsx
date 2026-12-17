@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "Is a second floor addition the same as a second story addition?",
-    a: "Yes. Both mean building a new floor on top of an existing house, either over the whole footprint or over one part of it, such as a wing or the garage. The cost ranges on this page apply to both, and so does the first step: checking whether the house below can carry the new floor.",
+    a: "Yes. Both mean building a new floor on top of an existing house, either over the whole footprint or over one part of it, such as a wing or the garage. People also call it a second story room addition or a two story addition. The cost ranges on this page apply to all of these, and so does the first step: checking whether the house below can carry the new floor.",
   },
   {
     q: "Who builds second-story additions in Houston?",
@@ -99,7 +99,7 @@ export default function SecondStoryAdditionCostGuidePage() {
     headline: "Second Story Addition in Houston: What It Costs and What It Takes",
     datePublished: "2026-09-14",
     description: metadata.description,
-    dateModified: "2026-12-06",
+    dateModified: "2026-12-17",
     image: `${BUSINESS.siteUrl}/images/second-story-addition-cost-4-completed.jpg`,
     author: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
     publisher: { "@type": "Organization", name: BUSINESS.name, url: BUSINESS.siteUrl },
@@ -251,6 +251,12 @@ export default function SecondStoryAdditionCostGuidePage() {
               what do they need if they cannot. A partial second floor over
               one wing is smaller, but it still needs the same check of what
               sits underneath it.
+            </p>
+            <p className="mb-5">
+              You will also hear it called a second story room addition, or a
+              two story addition when a one-story house is being turned into a
+              two-story one. It is still the same job, and the price ranges
+              below apply to all of them.
             </p>
 
             <h2 id="cost" className="mt-10 mb-4 scroll-mt-24 text-xl font-bold text-[#0B1F3A]">
@@ -415,6 +421,28 @@ export default function SecondStoryAdditionCostGuidePage() {
               height of the addition relative to the original house, so the
               size of the upstairs is partly decided by what the street will
               accept, not only by what the structure can carry.
+            </p>
+            <p className="mb-5">
+              The guidelines also look at how much house sits on the lot: the
+              total floor area against the lot size, and how close the new
+              upper walls come to the side property lines. On a narrow lot
+              those limits can settle the size of the upstairs before the
+              engineering does. Check them against your survey first, before
+              you pay for drawings the commission would send back.
+            </p>
+            <p className="mb-5">
+              That is why a second story room addition in the Heights often
+              goes over the back half of the bungalow instead of the whole
+              house. The front rooms and the roofline people see from the
+              street stay as they are, and the new bedroom, bath and stair sit
+              behind them. It can help the structure too, because the new
+              floor can come down on its own line of posts and piers and lean
+              less on hundred-year-old walls. How we engineer and build that
+              is on our page about{" "}
+              <Link href="/services/second-story-addition" className={link}>
+                second story additions in Houston
+              </Link>
+              .
             </p>
             <p className="mb-5">
               Many Heights houses are bungalows on narrow lots, which is

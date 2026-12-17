@@ -187,6 +187,18 @@ export default function HoustonTownhomeProjectPage() {
               at home. An extra bathroom was added as part of the same work.
             </p>
             <Figure photo={photos.shower} />
+            <p className="mb-5">
+              A townhome has to look inward. A single-family house on a tight lot has another way to grow, which is
+              up, and that is covered on our page about{" "}
+              <Link href="/services/second-story-addition" className="text-[#0B1F3A] underline hover:no-underline">
+                second story additions
+              </Link>
+              . For what that means on a narrow lot with a century-old bungalow, see what we look at before a{" "}
+              <Link href="/locations/houston-heights" className="text-[#0B1F3A] underline hover:no-underline">
+                room addition in Houston Heights
+              </Link>
+              .
+            </p>
 
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">The wall that came out</h2>
             <p className="mb-5">
