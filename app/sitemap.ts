@@ -45,6 +45,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // City + service experiment page, started 2026-12-17.
+  locationPages.push({
+    url: `${base}/locations/sugar-land/room-additions`,
+    lastModified: lm("/locations/sugar-land/room-additions"),
+    changeFrequency: "monthly",
+    priority: 0.8,
+  });
+
   const guideImages: Record<string, string[]> = {
     "load-bearing-wall-removal": [
       "/images/load-bearing-wall-removal-1-inspection.jpg",

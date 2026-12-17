@@ -46,7 +46,7 @@ const slugsOf = (name) => {
 };
 
 const map = {};
-const staticPages = { "/": "app/page.tsx", "/services": "app/services/page.tsx", "/locations": "app/locations/page.tsx", "/guides": "app/guides/page.tsx", "/projects": "app/projects/page.tsx", "/cost-estimator": "app/cost-estimator/page.tsx", "/about": "app/about/page.tsx", "/reviews": "app/reviews/page.tsx", "/contact": "app/contact/page.tsx", "/privacy": "app/privacy/page.tsx" };
+const staticPages = { "/": "app/page.tsx", "/services": "app/services/page.tsx", "/locations": "app/locations/page.tsx", "/guides": "app/guides/page.tsx", "/projects": "app/projects/page.tsx", "/cost-estimator": "app/cost-estimator/page.tsx", "/about": "app/about/page.tsx", "/reviews": "app/reviews/page.tsx", "/contact": "app/contact/page.tsx", "/privacy": "app/privacy/page.tsx", "/locations/sugar-land/room-additions": "app/locations/sugar-land/room-additions/page.tsx" };
 for (const [url, file] of Object.entries(staticPages)) if (existsSync(file)) map[url] = day(fileDate(file));
 for (const s of slugsOf("SERVICES")) map[`/services/${s}`] = day(entryDate(s));
 for (const s of slugsOf("SERVICE_AREAS")) map[`/locations/${s}`] = day(entryDate(s));
