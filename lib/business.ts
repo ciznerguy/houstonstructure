@@ -68,6 +68,13 @@ export const PERMIT_OFFICES: Record<string, { name: string; url: string }[]> = {
     { name: "Houston Permitting Center", url: "https://www.houstonpermittingcenter.org/" },
     { name: "City of Houston Office of Preservation", url: "https://www.houstontx.gov/planning/HistoricPres/" },
   ],
+  "north-houston": [
+    { name: "City of Tomball, Building Division", url: "https://www.tomballtx.gov/852/Building-Division" },
+    { name: "City of Conroe", url: "https://www.cityofconroe.org/" },
+    { name: "City of Willis", url: "https://www.ci.willis.tx.us/" },
+    { name: "Harris County Office of the County Engineer", url: "https://oce.harriscountytx.gov/" },
+    { name: "Montgomery County", url: "https://www.mctx.org/" },
+  ],
   "the-woodlands": [{ name: "The Woodlands Township, Covenant Administration", url: "https://www.thewoodlandstownship-tx.gov/Departments/Covenant-Administration" }],
   katy: [
     { name: "City of Katy, Permit and Building Services", url: "https://www.cityofkaty.com/government/city-departments/permits-building" },
@@ -686,6 +693,65 @@ export const SERVICE_AREAS: ServiceArea[] = [
       {
         q: "Can I build a room over my garage in The Woodlands?",
         a: "In many houses that is the simplest place to add a second floor, since the garage usually has a flat ceiling and a plain roof. The door header, the walls and the slab edge have to be checked for the new load, and the garage ceiling needs fire-rated drywall under the new room.",
+      },
+    ],
+  },
+  {
+    slug: "north-houston",
+    name: "North Houston",
+    blurb:
+      "Tomball, Conroe and Willis have what the inner neighborhoods do not: room on the lot. That makes the first question about an addition a real choice between building out and building up, and the ground, the septic system and the permit office all have a say in it.",
+    intro: [
+      "North of The Woodlands and Cypress, the lots get bigger and the houses get more varied. Within a few miles you can find a 1970s ranch house on an acre, a new subdivision with a strict HOA, and a lake house on a slope. We work in Tomball, Conroe and Willis, and the advice changes with each of them.",
+      "What most owners up here want is more house without moving: a bedroom, a bigger kitchen, or a full second floor. We check what the existing structure can carry, engineer the addition and build it, so the drawings and the construction come from the same firm.",
+    ],
+    sections: [
+      {
+        heading: "Second story or ground-floor room: what decides it here",
+        paragraphs: [
+          "On a narrow lot in the city, going up is often the only way to get more space. In Tomball, Conroe and Willis there is usually room to go out, and a ground-floor [home addition](/services/home-additions) is normally the simpler build. It gets its own foundation and leaves the old one alone.",
+          "Going up still makes sense in some cases. The yard may be taken by a septic field, a pool or an easement. The lot may slope. Or you may want to keep the trees and the view. A second story room addition over a garage or one wing of the house is often enough, and it does not mean lifting the whole roof.",
+          "Before anyone draws that, we look at the slab, the footings and the walls below, because they were built for one floor. Our page on [second story additions](/services/second-story-addition) explains how we check the structure and what we strengthen. For budget ranges, see the [second story addition cost guide](/guides/second-story-addition-cost).",
+        ],
+      },
+      {
+        heading: "Septic systems and extra bedrooms",
+        paragraphs: [
+          "Many homes outside the city limits are on septic instead of a city sewer, and that can shape an addition more than the structure does. Septic systems are sized partly by the number of bedrooms, so a new bedroom can mean the system has to be reviewed or enlarged. The tank and the drain field also need to stay clear of a new foundation.",
+          "Find out where the system is and what it was approved for before you settle on a layout. In Montgomery County, which covers Conroe and Willis, the county's environmental health office handles septic permits. It is an easy thing to check early and an expensive one to discover after the slab is poured.",
+        ],
+      },
+      {
+        heading: "Permits in Tomball, Conroe and Willis",
+        paragraphs: [
+          "Each of the three cities has its own building department, and an addition inside the city limits goes through that office. Outside the limits, the county is the place to ask. Tomball is in Harris County, while Conroe and Willis are in Montgomery County. A mailing address does not settle it, since plenty of homes with a Tomball or Willis address sit outside the city.",
+          "If you have an HOA, its approval is a separate step. Check the address and the HOA rules first, then design. We prepare the structural drawings that the review asks for.",
+        ],
+      },
+      {
+        heading: "Opening up an older ranch house",
+        paragraphs: [
+          "A lot of the older homes up here are one-story ranch houses with a closed kitchen and a low, broken-up living area. Sometimes the extra space an owner wants is already inside the house, behind a wall. We find out whether that wall carries the roof, size the beam that replaces it, and check what the posts will stand on. Here is how we handle [load-bearing wall removal](/services/load-bearing-wall-removal).",
+          "The soil north of the city is less uniform than the heavy clay in Katy or Sugar Land, and it can change from one property to the next. We look at how the house has moved so far instead of assuming, and that goes into the foundation design for anything we add.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you build second story room additions in Willis and Tomball?",
+        a: "Yes. We work in Tomball, Conroe and Willis. We start by checking whether the foundation and the walls below can carry a new floor, then engineer the addition and build it. A single room over a garage or one wing is possible on many houses, and it needs the same check as a full second floor.",
+      },
+      {
+        q: "Is it cheaper to build out than up in Conroe or Willis?",
+        a: "Usually, if the lot has the room. A ground-floor addition gets its own foundation, while a second story puts new weight on a house that was built for one floor. A septic field, a slope or an easement in the wrong place can change that, so look at the lot before you compare prices.",
+      },
+      {
+        q: "Will adding a bedroom affect my septic system?",
+        a: "It can. Septic systems are sized partly by bedroom count, so the system may need a review or an upgrade. Check with the county office that permits septic systems before you finalize the plan.",
+      },
+      {
+        q: "Who issues the permit for an addition?",
+        a: "Inside Tomball, Conroe or Willis, the city's building department. Outside the city limits, ask the county: Harris County for the Tomball area, Montgomery County for Conroe and Willis. An HOA approval, if you have one, is separate.",
       },
     ],
   },
