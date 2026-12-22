@@ -29,7 +29,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: BUSINESS.siteUrl,
+    // Relative, like the canonical above: each page shares its own URL.
+    url: "./",
     siteName: BUSINESS.name,
     images: [{ url: "/images/hero-framing.jpg", width: 1600, height: 900 }],
   },

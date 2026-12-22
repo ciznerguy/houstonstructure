@@ -154,6 +154,15 @@ export default function SecondStoryTimelinePage() {
               around them.
             </p>
 
+            <p className="mb-5">
+              If the lot has room to build out, a ground-floor room usually moves faster, because the roof over the
+              rest of the house stays on. Our page on{" "}
+              <Link href="/services/home-additions" className={link}>
+                home additions in Houston
+              </Link>{" "}
+              covers how those are designed and built.
+            </p>
+
             <h2 className="mt-10 mb-4 text-xl font-bold text-[#0B1F3A]">Questions we hear often</h2>
             <div className="space-y-5">
               {faqs.map((f) => (

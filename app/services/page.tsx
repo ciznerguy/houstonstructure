@@ -7,7 +7,7 @@ import { SERVICES } from "@/lib/business";
 export const metadata: Metadata = {
   title: "Structural Engineering Services",
   description:
-    "Foundation repair, structural repairs, inspection reports, and consulting from a licensed structural engineer serving Houston, TX.",
+    "Home additions, second stories, load-bearing wall removal, structural repairs, kitchens and bathrooms in Houston, engineered and built by one licensed firm.",
 };
 
 export default function ServicesPage() {
@@ -16,7 +16,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Services"
         title="Structural engineering services for Houston homes"
-        subtitle="Every service starts with an engineering evaluation. We diagnose the cause of the problem before recommending how to fix it."
+        subtitle="Additions, second stories, wall removal, repairs, kitchens and bathrooms, engineered and built by the same firm. Every service starts with an engineering evaluation. We diagnose the cause of the problem before recommending how to fix it."
         ctaLabel="Get a Free Home Addition Cost Estimate"
       />
       <section className="mx-auto max-w-6xl px-5 py-14">

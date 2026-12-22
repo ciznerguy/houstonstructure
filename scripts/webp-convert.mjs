@@ -4,20 +4,13 @@
 //   node scripts/webp-convert.mjs
 // Skips files whose WebP copy is newer than the JPG.
 //
-// FROZEN: images on the LBW30 experiment pages (wall removal, steel beams, and the
-// home-additions control page) are not converted until the experiment ends on
-// 2026-12-08, so those pages stay byte-for-byte the same. Empty this list after it ends.
+// FROZEN: file name prefixes to leave as JPG while an experiment needs a page
+// unchanged. Empty since the LBW30 experiment ended on 2026-12-08.
 import sharp from "sharp";
 import { readdirSync, statSync, existsSync } from "node:fs";
 import path from "node:path";
 
-const FROZEN = [
-  "load-bearing-wall-removal",
-  "steel-beam-installation",
-  "home-additions",
-  "commercial-wall-removal",
-  "project-bellaire-open-plan",
-];
+const FROZEN = [];
 
 const dir = "public/images";
 let made = 0, before = 0, after = 0;

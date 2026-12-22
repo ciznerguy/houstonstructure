@@ -15,7 +15,7 @@ function hasWebp(src: string) {
   return existsSync(path.join(process.cwd(), "public", toWebp(src)));
 }
 
-// `plain` forces the original <img>, for pages that must not change (LBW30 experiment).
+// `plain` forces the original <img>, for a page that must not change during an experiment.
 export default function Img({ plain, ...props }: ComponentProps<"img"> & { plain?: boolean }) {
   const { src, srcSet, sizes } = props;
   if (plain || typeof src !== "string" || !src.endsWith(".jpg") || !hasWebp(src)) {

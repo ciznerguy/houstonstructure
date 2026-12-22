@@ -38,8 +38,8 @@ export default function Home() {
               Structural Engineer in Houston, TX · General Contractor
             </div>
             <h1 className="mt-4 text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
-              Add the space. Open up the floor plan. Engineered and built by
-              one Houston firm.
+              Home additions, second stories and open floor plans, engineered
+              and built by one Houston firm.
             </h1>
             <p className="mt-5 max-w-lg text-slate-300">
               Room additions, second stories, load-bearing walls and the steel

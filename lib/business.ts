@@ -44,6 +44,11 @@ export const BUSINESS = {
 export type ServiceArea = {
   slug: string;
   name: string;
+  // Meta description written for this area alone. Omit to use the shared one.
+  metaDescription?: string;
+  // H1 matching the page title. Trial on two areas since 2026-12-22; the
+  // October 2026 swap of every city title at once was followed by drops.
+  heroTitle?: string;
   blurb: string;
   intro: string[];
   sections?: { heading: string; paragraphs: string[] }[];
@@ -91,6 +96,8 @@ export const PERMIT_OFFICES: Record<string, { name: string; url: string }[]> = {
 export const SERVICE_AREAS: ServiceArea[] = [
   {
     slug: "spring-valley-village",
+    metaDescription:
+      "Adding a floor or a room to a 1950s or 60s Spring Valley Village ranch? We check the slab, handle the village permit and build it. Call (713) 992-5454.",
     name: "Spring Valley Village",
     blurb:
       "One of the six Memorial Villages, Spring Valley Village is built almost entirely on mid-century construction from the 1950s and 60s. We're regularly asked to evaluate original foundations before a renovation or addition proceeds, since decades-old slabs weren't engineered for today's larger footprints.",
@@ -118,6 +125,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
         paragraphs: [
           "Sixty years is long enough for small framing problems to become visible ones. A ridge that has started to dip, a ceiling that cracks along the same line every summer, a header over a widened doorway that a previous owner never sized properly. None of these mean the house is failing, but each one tells us where load is going that it should not.",
           "When we find one, we trace it back to the cause and design the fix around that, rather than patching the symptom. Sometimes it is a single sistered rafter. Sometimes it is a new beam and a post down to a proper footing. You can read more about how we approach [structural repairs](/services/structural-repairs) on older homes.",
+          "Bathrooms in these ranches deserve a look before new tile goes down. The drain lines under a slab from the 1950s or 1960s are often cast iron and near the end of their life, and replacing them is far easier while the floor is open. We cover that on our [bathroom remodeling](/services/bathroom-remodeling) page.",
         ],
       },
     ],
@@ -142,6 +150,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "piney-point-village",
+    metaDescription:
+      "Room additions, wide-open spans and structural repairs in Piney Point Village, planned around the big trees on your lot. Engineered and built by one firm.",
     name: "Piney Point Village",
     blurb:
       "Piney Point Village's oversized wooded lots come with oversized tree root systems, and root intrusion into slab foundations is one of the most common calls we take here. We evaluate whether a tree needs to come out, whether a root barrier will do the job, or whether the foundation itself needs repair.",
@@ -193,6 +203,9 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "bunker-hill-village",
+    metaDescription:
+      "Add on to your Bunker Hill Village home or tear it down? We check what the original foundation can carry, then engineer and build the addition.",
+    heroTitle: "Room Additions & Structural Engineer in Bunker Hill Village, TX",
     name: "Bunker Hill Village",
     blurb:
       "Bunker Hill Village has seen a steady wave of teardown-and-rebuild construction alongside its original mid-century homes. We provide structural evaluations both for homeowners renovating an existing house and for builders needing a foundation plan for new construction on a cleared lot.",
@@ -244,6 +257,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "hedwig-village",
+    metaDescription:
+      "On a tight Hedwig Village lot, more room usually means going up. Second stories, additions and repairs that take drainage and the neighbors into account.",
     name: "Hedwig Village",
     blurb:
       "Hedwig Village's tight lot spacing means drainage from one property routinely affects the next. When we're called out here, tracing how water moves across neighboring lots is often as important as the foundation inspection itself.",
@@ -295,6 +310,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "hilshire-village",
+    metaDescription:
+      "Second opinions, room additions and structural repairs in Hilshire Village, from a licensed firm that engineers the work and builds it. Call (713) 992-5454.",
     name: "Hilshire Village",
     blurb:
       "Hilshire Village still has many homes on their original 1950s-60s foundations. We see a lot of second-opinion requests here, from homeowners who already have one contractor's repair quote and want an independent engineering read before committing.",
@@ -346,6 +363,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "hunters-creek-village",
+    metaDescription:
+      "Building near the creek? Room additions, second stories and structural repairs in Hunters Creek Village, designed around the floodplain rules.",
     name: "Hunters Creek Village",
     blurb:
       "Hunters Creek Village sits along the creek it's named for, and properties near the waterway tend to see more moisture-driven foundation movement than those set further back. We factor drainage and creek proximity into every evaluation here.",
@@ -372,7 +391,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
         heading: "Repairs on homes that live with water",
         paragraphs: [
           "Near the creek, foundation movement often follows the water table through the year: down in a dry summer, back up after a wet spring. Repairs that ignore that cycle tend not to last. We time our measurements where we can, look at the full pattern and design [structural repairs](/services/structural-repairs) that account for the ground moving under the house rather than assuming it will stay put.",
-          "Wood framing near the floor line is worth a look too. Years of high humidity or past flooding can soften sill plates and the bottoms of studs, and that damage is hidden behind finished walls until a door stops closing or a floor starts to slope.",
+          "Wood framing near the floor line is worth a look too. Years of high humidity or past flooding can soften sill plates and the bottoms of studs, and that damage is hidden behind finished walls until a door stops closing or a floor starts to slope. A ground-floor bathroom that is due for new tile is a good chance to look, because the walls and floor are already open. Our [bathroom remodeling](/services/bathroom-remodeling) work includes repairing what we find underneath.",
         ],
       },
     ],
@@ -397,6 +416,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "bellaire",
+    metaDescription:
+      "Repair, add on or rebuild? Second stories, room additions and wall removal in Bellaire, TX, with drawings prepared for the city's own building department.",
     name: "Bellaire",
     blurb:
       "Bellaire is its own city with its own building department, built on gumbo clay, with a housing stock that runs from 1940s bungalows to brand new three-story rebuilds on the same block. Structural questions here usually start with one decision: repair what's there, or start over.",
@@ -477,6 +498,9 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "west-university-place",
+    metaDescription:
+      "Open the ground floor or add a room in West University Place. We engineer and build for narrow lots, close neighbors and the city's plan review.",
+    heroTitle: "Room Additions & Structural Engineer in West University Place, TX",
     name: "West University Place",
     blurb:
       "West U is a small incorporated city of mostly rebuilt homes on small lots, with its own building department and some of the strictest review in the area. Most structural work here happens within tight setbacks and next to a neighbor's wall.",
@@ -495,14 +519,14 @@ export const SERVICE_AREAS: ServiceArea[] = [
       {
         heading: "Opening up the ground floor",
         paragraphs: [
-          "The most common request we get in West U is removing a wall on the first floor of a newer home to connect the kitchen to the living space. In a two or three story house, a first-floor wall is frequently carrying bedrooms above it, sometimes a bathroom, and occasionally a point load from a beam higher up. The beam that replaces it is usually steel rather than lumber, because the depth available inside the ceiling is limited and the load is higher than in a single-story house.",
+          "The most common request we get in West U is removing a wall on the first floor of a newer home to connect the kitchen to the living space. In a two or three story house, a first-floor wall is frequently carrying bedrooms above it, sometimes a bathroom, and occasionally a point load from a beam higher up. The beam that replaces it is usually steel rather than lumber, because the depth available inside the ceiling is limited and the load is higher than in a single-story house. When the kitchen is being redone at the same time, we design and build that too, as part of the same [kitchen remodeling](/services/kitchen-remodeling) project.",
           "The ends of that beam are where these projects get interesting. The columns have to reach the foundation, which on a narrow house can mean carrying the load down inside a wall on the floor below, and the slab under each column often needs a footing it wasn't built with. None of this is exotic, but it is why a wall removal in West U is rarely the simplest version of the job.",
         ],
       },
       {
         heading: "The few original homes left",
         paragraphs: [
-          "Not everything in West U has been rebuilt. The original bungalows that remain are often on pier and beam foundations, with framing that was adequate for a small one-story house and is now expected to carry a renovation, a rear addition, or a converted attic. Those homes bring a different set of questions: whether the existing floor framing can take a modern kitchen and bathroom, what the piers are actually sitting on, and whether the original roof structure allows the attic conversion the owner has in mind.",
+          "Not everything in West U has been rebuilt. The original bungalows that remain are often on pier and beam foundations, with framing that was adequate for a small one-story house and is now expected to carry a renovation, a rear addition, or a converted attic. Those homes bring a different set of questions: whether the existing floor framing can take a modern kitchen and bathroom, what the piers are actually sitting on, and whether the original roof structure allows the attic conversion the owner has in mind. Where the framing has already sagged or been cut, the [structural repairs](/services/structural-repairs) come first and the new finishes after.",
           "Where the plan is to go up rather than back, the piers, the girders and the wall framing all get checked against the new load first. Our guide to a [second story addition in Houston](/guides/second-story-addition-cost) explains what that work does to the price.",
           "Owners of these houses are frequently making the same repair or rebuild decision that comes up in Bellaire, with the added factor that in West U the land value is high enough that the math often pushes toward a rebuild. We give you the structural half of that answer.",
         ],
@@ -547,6 +571,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "houston-heights",
+    metaDescription:
+      "Can your Heights bungalow carry a second story? We check the piers and framing, work within historic district rules, and build the addition.",
     name: "Houston Heights",
     blurb:
       "The Heights is bungalows from the 1900s and 1920s on narrow lots, most of them on pier and beam rather than slab, and much of it inside a City of Houston historic district. Almost every structural question here ends up being about going up rather than out.",
@@ -623,6 +649,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "the-woodlands",
+    metaDescription:
+      "Room additions and second stories in The Woodlands, planned around covenant review and the trees on your lot. One licensed firm engineers and builds.",
     name: "The Woodlands",
     blurb:
       "The Woodlands' mature pine forest canopy is part of its appeal, but those same root systems compete aggressively for soil moisture, pulling water away from foundations during dry stretches and contributing to uneven settlement.",
@@ -698,6 +726,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "north-houston",
+    metaDescription:
+      "Room additions and second stories in Tomball, Conroe and Willis, with the septic system, the soil and the permit office checked before design starts.",
     name: "North Houston",
     blurb:
       "Tomball, Conroe and Willis have what the inner neighborhoods do not: room on the lot. That makes the first question about an addition a real choice between building out and building up, and the ground, the septic system and the permit office all have a say in it.",
@@ -757,6 +787,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "katy",
+    metaDescription:
+      "Second stories, room additions and wall removal in Katy, TX. We sort out which county handles your permit, then engineer the work and build it.",
     name: "Katy",
     blurb:
       "Katy's rapid growth means most of our calls here involve newer construction, not old age. We evaluate builder-grade foundation work, check compaction on graded lots, and catch settlement issues early before they become bigger structural problems.",
@@ -832,6 +864,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "cypress",
+    metaDescription:
+      "Adding a second story, a room or an open kitchen in Cypress, TX? We check the slab first, then engineer and build it. Call (713) 992-5454.",
     name: "Cypress",
     blurb:
       "Cypress has grown as fast as almost anywhere in the Houston metro, and that pace means we're frequently called in to verify a builder's foundation work or investigate early settlement in homes that are only a few years old.",
@@ -941,6 +975,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "pearland",
+    metaDescription:
+      "Room additions, second stories and wall removal in Pearland, TX, with drainage and fill checked before the foundation is designed. Call (713) 992-5454.",
     name: "Pearland",
     blurb:
       "Pearland's flat, low-lying terrain and high water table put steady pressure on foundations, especially after the heavy rain events common along this part of the Gulf Coast.",
@@ -969,7 +1005,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
         heading: "Built on fill, on former farmland",
         paragraphs: [
           "Large parts of modern Pearland went up on land that was farmland and pasture within living memory, and developing flat, poorly draining ground means bringing in fill and engineering the drainage from scratch. Shadow Creek Ranch and the other big developments on the west side are built this way.",
-          "Engineered fill done properly is fine. The issue is that fill behaves according to how carefully it was placed and compacted, and that varies between developments, between phases within a development, and sometimes between adjacent streets. When we see movement in a Pearland house built in the last twenty years, the question is usually about the ground it sits on rather than the construction of the house.",
+          "Engineered fill done properly is fine. The issue is that fill behaves according to how carefully it was placed and compacted, and that varies between developments, between phases within a development, and sometimes between adjacent streets. When we see movement in a Pearland house built in the last twenty years, the question is usually about the ground it sits on rather than the construction of the house. If that movement has reached the framing, with doors out of square or a beam that has dropped, we design and carry out the [structural repairs](/services/structural-repairs) as well.",
           "This is why we ask what section and what year before we arrive. It tells us what pattern to expect and what to rule out.",
         ],
       },
@@ -986,7 +1022,7 @@ export const SERVICE_AREAS: ServiceArea[] = [
         paragraphs: [
           "Lot sizes in Pearland are generally more generous than in the older inner-loop neighborhoods, so building outward is more often an option here than it is in Bellaire or West U. A ground-floor addition on a Pearland lot is usually a question of how the new slab ties into the existing one and whether the two will move together, which on this soil is the part that deserves attention. We cover that on the [home additions](/services/home-additions) page.",
           "Where owners do want to go up, the checks are the same as anywhere: the slab, the footings, and the bearing walls have to be verified against the new load before the design is settled. See [how we build second stories](/services/second-story-addition), and for the price ranges we see, [what a second story addition costs in Houston](/guides/second-story-addition-cost).",
-          "And the most common interior request, opening the kitchen to the living area, runs through the same process as everywhere else in the metro. The city will want the beam sized and sealed. More on that here: [load-bearing wall removal](/services/load-bearing-wall-removal).",
+          "And the most common interior request, opening the kitchen to the living area, runs through the same process as everywhere else in the metro. The city will want the beam sized and sealed. More on that here: [load-bearing wall removal](/services/load-bearing-wall-removal). If new cabinets and counters are part of the plan, our [kitchen remodeling](/services/kitchen-remodeling) page explains how we design and build the room around the opening.",
         ],
       },
     ],
@@ -1015,6 +1051,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "missouri-city",
+    metaDescription:
+      "Room additions, second stories and structural repairs in Missouri City, TX, from Quail Valley to the newer communities. Engineered and built by one firm.",
     name: "Missouri City",
     blurb:
       "Missouri City spans a mix of established neighborhoods and newer master-planned developments, and the structural issues we see vary accordingly: older homes with decades of soil movement behind them, newer ones still settling into their first few years.",
@@ -1191,6 +1229,8 @@ export const SERVICE_AREAS: ServiceArea[] = [
   },
   {
     slug: "fort-bend-county",
+    metaDescription:
+      "Large remodels, home additions and second stories across Fort Bend County, engineered for its clay soil and built by the same licensed firm.",
     name: "Fort Bend County",
     blurb:
       "Fort Bend sits on some of the most expansive clay in Texas, and it has grown faster than almost any county in the country. Most of what we are asked to do here is not a repair. It is the structural engineering behind a large remodel or an addition.",
@@ -1315,6 +1355,9 @@ export const SERVICES: Service[] = [
     // ("second story addition contractors", "second story addition near me").
     seoTitle: "Second Story Addition Contractors: Engineering and Construction",
     heroTitle: "Second Story Addition Contractors",
+    // Houston is in the description only. The title stays without it, see above.
+    seoDescription:
+      "Second story addition contractors serving Houston. We check whether your house can carry another floor, design the reinforcement it needs, and build it.",
     summary:
       "Adding a floor on top of a house that was built for one. We check whether yours can carry it, design the reinforcement if it can't, and build it.",
     description: [
@@ -1461,6 +1504,8 @@ export const SERVICES: Service[] = [
   {
     slug: "home-additions",
     seoTitle: "Home Additions in Houston, TX",
+    seoDescription:
+      "Home additions in Houston, TX: family rooms, primary suites and bump-outs, engineered, permitted and built by one licensed team. See typical costs and timing.",
     name: "Home Additions",
     shortName: "Home Additions",
     image: "/images/home-additions.jpg",
@@ -1633,6 +1678,8 @@ export const SERVICES: Service[] = [
   {
     slug: "load-bearing-wall-removal",
     seoTitle: "Load-Bearing Wall Removal in Houston, TX",
+    seoDescription:
+      "Load-bearing wall removal in Houston, TX. We check the wall, size the beam, handle the engineer's letter and permit drawings, and do the work ourselves.",
     name: "Load-Bearing Wall Assessment & Removal",
     shortName: "Load-Bearing Walls",
     image: "/images/load-bearing-wall-removal.jpg",
