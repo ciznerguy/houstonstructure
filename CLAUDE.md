@@ -34,6 +34,8 @@ This is a closed list of specific, named actions that can be done end-to-end wit
 
 3. **Read-only analytics/Search Console queries** (approved 2026-08-02): running Node scripts against the GA4 Data API and/or Search Console API via `scripts/google-auth.mjs` to check traffic, impressions, clicks, etc. — GET-only, no writes, no side effects. Write the query script to a fixed path under `scratchpad/` (e.g. `scratchpad/ga4-check.mjs`) and invoke via `node "C:\Users\User\Desktop\levi-structural-site\scratchpad\<name>.mjs"` — matches the fixed-script-path permission workaround from item 1. When checking traffic/leads numbers, filter to United States only unless told otherwise — non-US sessions in this data are noise (bots, the user's own/team's out-of-country access), not real prospects.
 
+4. **Executing a promotion action approved in the dashboard** (approved 2026-12-12): an action Guy approved with the "אשר" button in the dashboard tab "הזדמנויות קידום" (saved in `data/opps/approvals`), or named in chat with "בצע", may be edited, built, committed and pushed to `master` without asking again. This is the only exception to the rule that git happens only on Guy's request: commit only that action's own files, never other uncommitted work. Procedure: `scratchpad/opps/EXECUTE.md`. Daily run: scheduled task `promote-opps-morning` at 08:00.
+
 ## Commands
 
 ```bash

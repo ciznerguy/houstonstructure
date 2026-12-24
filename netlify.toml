@@ -26,3 +26,12 @@
   to = "/projects/room-addition-case-study"
   status = 301
   force = true
+
+# http://www used to take two hops (http://www -> https://www -> apex). Send it
+# straight to the apex in one. Netlify may apply its own HTTPS upgrade before
+# reading this rule; if so, the live check after deploy will still show 2 hops.
+[[redirects]]
+  from = "http://www.houstonstructure.com/*"
+  to = "https://houstonstructure.com/:splat"
+  status = 301
+  force = true
