@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Schema from "@/components/Schema";
 import FloatingContactButton from "@/components/FloatingContactButton";
 import FloatingCostEstimatorButton from "@/components/FloatingCostEstimatorButton";
+import ExitPopup from "@/components/ExitPopup";
 import { BUSINESS } from "@/lib/business";
 
 const geistSans = Geist({
@@ -79,6 +80,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <Header />
         <FloatingContactButton />
         <FloatingCostEstimatorButton />
+        <ExitPopup />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>

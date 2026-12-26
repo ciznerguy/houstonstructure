@@ -1,10 +1,13 @@
+import { quietExitPopup } from "@/lib/exit-popup";
+
 declare global {
   interface Window {
     dataLayer?: Record<string, unknown>[];
   }
 }
 
-export async function submitNetlifyForm(formName: string, fields: Record<string, string>) {
+// Resolves to true for a real lead, false when the function flagged it as spam.
+export async function submitNetlifyForm(formName: string, fields: Record<string, string>): Promise<boolean> {
   // Fire-and-forget: store a copy in Netlify Forms for a dashboard record (non-critical if it fails).
   fetch("/", {
     method: "POST",
@@ -23,7 +26,9 @@ export async function submitNetlifyForm(formName: string, fields: Record<string,
   // The function flags bot submissions; the visitor still sees success, but
   // nothing is pushed to GTM so it is never counted as a generate_lead.
   const { spam } = await res.json().catch(() => ({ spam: false }));
-  if (spam) return;
+  if (spam) return false;
+
+  quietExitPopup(365);
 
   // Only fires on a confirmed successful send, not on every submit attempt.
   //
@@ -49,4 +54,5 @@ export async function submitNetlifyForm(formName: string, fields: Record<string,
       eventTimeout: 1000,
     });
   });
+  return true;
 }
